@@ -1,0 +1,5969 @@
+{
+ "meta": {
+  "game": "renegade-platinum 1.3.0",
+  "base": "CPUE Rev 1",
+  "romSha1": "0862ec35b24de5c7e2dcb88c9eea0873110d755c",
+  "patchedSha1": "d4ee068b7e0a19a848436369f145e3154afe13ca",
+  "patch": "RenegadePlatinum4997.xdelta",
+  "narc": "poketool/icongra/pl_poke_icon.narc",
+  "iconStart": 7,
+  "paletteTable": "0x20F0780",
+  "generator": "tools/party-icons.js",
+  "generated": "2026-12-01T23:40:34.462Z",
+  "iconsSha": "27a1c71a306c05825835be1b4d6cbad84ac13953",
+  "changes": [
+   {
+    "commit": "25b61f8",
+    "date": "2026-12-01T23:40:34.462Z",
+    "paths": [
+     "tools/party-icons.js",
+     "icons/*.png",
+     "manifest.json"
+    ],
+    "note": "extract 540 party icons (poketool/icongra/pl_poke_icon.narc, palette table 0x20F0780)"
+   }
+  ]
+ },
+ "icons": [
+  {
+   "id": "000",
+   "species": 0,
+   "form": 0,
+   "sha1": "79bd6d31a588a584d7cb63ae41db95a40cd4aec1",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 7,
+    "palette": 0
+   }
+  },
+  {
+   "id": "001",
+   "species": 1,
+   "form": 0,
+   "sha1": "7fcbf36aeb7f9aab468ac2710e8f50fc4170f26b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 8,
+    "palette": 1
+   }
+  },
+  {
+   "id": "002",
+   "species": 2,
+   "form": 0,
+   "sha1": "f9e30c357ef6d9187e1c0251e38cd5990ba11f94",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 9,
+    "palette": 1
+   }
+  },
+  {
+   "id": "003",
+   "species": 3,
+   "form": 0,
+   "sha1": "c5a175d5cdb0377584b4ef8401924974c8d2b01b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 10,
+    "palette": 1
+   }
+  },
+  {
+   "id": "004",
+   "species": 4,
+   "form": 0,
+   "sha1": "09aae7ac973ddfbc916e16f21f5b3e8a8e49d109",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 11,
+    "palette": 0
+   }
+  },
+  {
+   "id": "005",
+   "species": 5,
+   "form": 0,
+   "sha1": "3eaa46e05abd33d28bacc7447886539b09bdf385",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 12,
+    "palette": 0
+   }
+  },
+  {
+   "id": "006",
+   "species": 6,
+   "form": 0,
+   "sha1": "1e7feb052c3de1b77f548bafc265f9397c579e17",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 13,
+    "palette": 0
+   }
+  },
+  {
+   "id": "007",
+   "species": 7,
+   "form": 0,
+   "sha1": "55fcbafb37c6a66880f0596b665670ece62d60b0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 14,
+    "palette": 0
+   }
+  },
+  {
+   "id": "008",
+   "species": 8,
+   "form": 0,
+   "sha1": "6cdea4db4403ab8b90d7c37e78f78c0c9077343d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 15,
+    "palette": 2
+   }
+  },
+  {
+   "id": "009",
+   "species": 9,
+   "form": 0,
+   "sha1": "ff59535f09aef62a9104890ae4eab88b34881cdd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 16,
+    "palette": 2
+   }
+  },
+  {
+   "id": "010",
+   "species": 10,
+   "form": 0,
+   "sha1": "72cee05c5be2e187c3073efc187d0f1a38d84084",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 17,
+    "palette": 1
+   }
+  },
+  {
+   "id": "011",
+   "species": 11,
+   "form": 0,
+   "sha1": "67c5529c08f1e2d94d09c8c8222471be4f984b94",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 18,
+    "palette": 1
+   }
+  },
+  {
+   "id": "012",
+   "species": 12,
+   "form": 0,
+   "sha1": "6eb593309477c3582d03f3fc91008f87d46b7825",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 19,
+    "palette": 0
+   }
+  },
+  {
+   "id": "013",
+   "species": 13,
+   "form": 0,
+   "sha1": "4574f70887c9f9933c2f1aa08c3000c1a593ac21",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 20,
+    "palette": 1
+   }
+  },
+  {
+   "id": "014",
+   "species": 14,
+   "form": 0,
+   "sha1": "65361b2727e4ef98ae90c261faa69671fdd383bf",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 21,
+    "palette": 2
+   }
+  },
+  {
+   "id": "015",
+   "species": 15,
+   "form": 0,
+   "sha1": "2f6244abea1d572ffb9aed14be4933fe52d68dc8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 22,
+    "palette": 2
+   }
+  },
+  {
+   "id": "016",
+   "species": 16,
+   "form": 0,
+   "sha1": "47ddf0faeab817d85205c85ffb91386acaffa6c5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 23,
+    "palette": 0
+   }
+  },
+  {
+   "id": "017",
+   "species": 17,
+   "form": 0,
+   "sha1": "ffa1524f9bf4d5c6b7365f42398b71f17c7970c0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 24,
+    "palette": 0
+   }
+  },
+  {
+   "id": "018",
+   "species": 18,
+   "form": 0,
+   "sha1": "c45ee0d5e5e1d06adfb553a5990ed7d008808eb9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 25,
+    "palette": 0
+   }
+  },
+  {
+   "id": "019",
+   "species": 19,
+   "form": 0,
+   "sha1": "928f009cc393e851e1df24b618ba86da9f93b968",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 26,
+    "palette": 2
+   }
+  },
+  {
+   "id": "020",
+   "species": 20,
+   "form": 0,
+   "sha1": "0720cf620aa52959220113ead910ea5ad16894a0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 27,
+    "palette": 1
+   }
+  },
+  {
+   "id": "021",
+   "species": 21,
+   "form": 0,
+   "sha1": "c497f61def7e7ea3d48832c4a11fce5831605e6e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 28,
+    "palette": 0
+   }
+  },
+  {
+   "id": "022",
+   "species": 22,
+   "form": 0,
+   "sha1": "cdbbfcff2dd10852388af87b6ed87aedb47296ef",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 29,
+    "palette": 0
+   }
+  },
+  {
+   "id": "023",
+   "species": 23,
+   "form": 0,
+   "sha1": "5ae44c08fcdda3ca235988532e70daecf8fb12b7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 30,
+    "palette": 2
+   }
+  },
+  {
+   "id": "024",
+   "species": 24,
+   "form": 0,
+   "sha1": "e36e48fa53b7222d08bdc39fc2df643a06aef683",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 31,
+    "palette": 2
+   }
+  },
+  {
+   "id": "025",
+   "species": 25,
+   "form": 0,
+   "sha1": "111e7a1760906ba23457a29691980a5954043fdb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 32,
+    "palette": 2
+   }
+  },
+  {
+   "id": "026",
+   "species": 26,
+   "form": 0,
+   "sha1": "5e809304eb9ed91dc71edd0978612e6ec3cc8e0b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 33,
+    "palette": 0
+   }
+  },
+  {
+   "id": "027",
+   "species": 27,
+   "form": 0,
+   "sha1": "14d27e026218bdd7df8bc53179cfdf653d7ef802",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 34,
+    "palette": 2
+   }
+  },
+  {
+   "id": "028",
+   "species": 28,
+   "form": 0,
+   "sha1": "bdd86a85377730c4d80bf9016d43fc1a67852e44",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 35,
+    "palette": 2
+   }
+  },
+  {
+   "id": "029",
+   "species": 29,
+   "form": 0,
+   "sha1": "db24fb9f38eba2d1a4dc4f23c004699f746ea382",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 36,
+    "palette": 0
+   }
+  },
+  {
+   "id": "030",
+   "species": 30,
+   "form": 0,
+   "sha1": "671b673a82b30a32ef4fbd8af971bb58addf2138",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 37,
+    "palette": 0
+   }
+  },
+  {
+   "id": "031",
+   "species": 31,
+   "form": 0,
+   "sha1": "ebc7f2f607f421fcf6ce82d9698caf4ec3929131",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 38,
+    "palette": 0
+   }
+  },
+  {
+   "id": "032",
+   "species": 32,
+   "form": 0,
+   "sha1": "030c371aead8ad0c7b0303309e35f87e3f611e3c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 39,
+    "palette": 2
+   }
+  },
+  {
+   "id": "033",
+   "species": 33,
+   "form": 0,
+   "sha1": "804cd7b033e0a7b8d20d16b36b200d8f742ba4a3",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 40,
+    "palette": 2
+   }
+  },
+  {
+   "id": "034",
+   "species": 34,
+   "form": 0,
+   "sha1": "c2e1e059405321ef788f6a9abb7aaa4aeb9fff89",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 41,
+    "palette": 2
+   }
+  },
+  {
+   "id": "035",
+   "species": 35,
+   "form": 0,
+   "sha1": "acf543b9b896592b084cd8569a65fcd3d3235ca9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 42,
+    "palette": 0
+   }
+  },
+  {
+   "id": "036",
+   "species": 36,
+   "form": 0,
+   "sha1": "230afc54cd6b627e0f90e94231a2c6d41ab8449b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 43,
+    "palette": 0
+   }
+  },
+  {
+   "id": "037",
+   "species": 37,
+   "form": 0,
+   "sha1": "eb510d9f03c5b970fb543680d216563d38885d47",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 44,
+    "palette": 2
+   }
+  },
+  {
+   "id": "038",
+   "species": 38,
+   "form": 0,
+   "sha1": "21960e5f001ae9067f572e44103bb9a90d6371fe",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 45,
+    "palette": 1
+   }
+  },
+  {
+   "id": "039",
+   "species": 39,
+   "form": 0,
+   "sha1": "4f33bff0d617718390afc66a9ff71642f04b2585",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 46,
+    "palette": 0
+   }
+  },
+  {
+   "id": "040",
+   "species": 40,
+   "form": 0,
+   "sha1": "fe70016a28599bbba7320f6ae3de35788c4cc78c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 47,
+    "palette": 0
+   }
+  },
+  {
+   "id": "041",
+   "species": 41,
+   "form": 0,
+   "sha1": "d34e3899bf29aae954145efc7bc7665efe8835de",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 48,
+    "palette": 2
+   }
+  },
+  {
+   "id": "042",
+   "species": 42,
+   "form": 0,
+   "sha1": "a923c3a25a6d01ec2721ecfb34085b7b84264e41",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 49,
+    "palette": 2
+   }
+  },
+  {
+   "id": "043",
+   "species": 43,
+   "form": 0,
+   "sha1": "85ef65a77199df3f3b560e11a95287845d848524",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 50,
+    "palette": 1
+   }
+  },
+  {
+   "id": "044",
+   "species": 44,
+   "form": 0,
+   "sha1": "b97b0b4ca0dd0343474be210b6230a86a59776ad",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 51,
+    "palette": 0
+   }
+  },
+  {
+   "id": "045",
+   "species": 45,
+   "form": 0,
+   "sha1": "c3f79f79a6a2676627c4ed1ddf1f686c80a0b5a9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 52,
+    "palette": 0
+   }
+  },
+  {
+   "id": "046",
+   "species": 46,
+   "form": 0,
+   "sha1": "624b10e0cf9843140551c4e0c2e154189cb65f1a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 53,
+    "palette": 0
+   }
+  },
+  {
+   "id": "047",
+   "species": 47,
+   "form": 0,
+   "sha1": "6cacc0504fa56a74b9835c7d0860ec4fad4b9bab",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 54,
+    "palette": 0
+   }
+  },
+  {
+   "id": "048",
+   "species": 48,
+   "form": 0,
+   "sha1": "6ef55f4cc3ed7db2c1bff5d2a2542ff018254455",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 55,
+    "palette": 0
+   }
+  },
+  {
+   "id": "049",
+   "species": 49,
+   "form": 0,
+   "sha1": "b4ce10ccba502c169d47f1cc6c6cbe67143ec8f4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 56,
+    "palette": 2
+   }
+  },
+  {
+   "id": "050",
+   "species": 50,
+   "form": 0,
+   "sha1": "ec25134317d266247c39c6584c2ff9c1f8c7c539",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 57,
+    "palette": 2
+   }
+  },
+  {
+   "id": "051",
+   "species": 51,
+   "form": 0,
+   "sha1": "abc73ed3342de0f284182494ecf05e160bc108c7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 58,
+    "palette": 2
+   }
+  },
+  {
+   "id": "052",
+   "species": 52,
+   "form": 0,
+   "sha1": "f32a5407540cc426cdd206f96d116795dc86fc44",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 59,
+    "palette": 1
+   }
+  },
+  {
+   "id": "053",
+   "species": 53,
+   "form": 0,
+   "sha1": "4f16878567389a9b183e5106a593bcd6b5bee821",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 60,
+    "palette": 1
+   }
+  },
+  {
+   "id": "054",
+   "species": 54,
+   "form": 0,
+   "sha1": "2c6de20ea61d6acb098e7ea28038b39333be0408",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 61,
+    "palette": 1
+   }
+  },
+  {
+   "id": "055",
+   "species": 55,
+   "form": 0,
+   "sha1": "746b1495c2a3250f41fe9209c8aa0de489493388",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 62,
+    "palette": 0
+   }
+  },
+  {
+   "id": "056",
+   "species": 56,
+   "form": 0,
+   "sha1": "539ae0e4c8e3d0937fe469cc2c0e017c27a105fb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 63,
+    "palette": 1
+   }
+  },
+  {
+   "id": "057",
+   "species": 57,
+   "form": 0,
+   "sha1": "f728088ccf9b817c0696fbf5f176e42a38333073",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 64,
+    "palette": 1
+   }
+  },
+  {
+   "id": "058",
+   "species": 58,
+   "form": 0,
+   "sha1": "d010629afbbcdd15985a6ade0752c60d45642464",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 65,
+    "palette": 0
+   }
+  },
+  {
+   "id": "059",
+   "species": 59,
+   "form": 0,
+   "sha1": "6272beaec4cdb82c926ff1e11bc712fc3d6c6044",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 66,
+    "palette": 0
+   }
+  },
+  {
+   "id": "060",
+   "species": 60,
+   "form": 0,
+   "sha1": "fda0b15ac6351215fff2893b206cdec04b3dced6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 67,
+    "palette": 0
+   }
+  },
+  {
+   "id": "061",
+   "species": 61,
+   "form": 0,
+   "sha1": "2149a9ee8d70bee9c0a882e53e51315888a969ed",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 68,
+    "palette": 0
+   }
+  },
+  {
+   "id": "062",
+   "species": 62,
+   "form": 0,
+   "sha1": "12d5946adb9dd8b26a81e4d3be6136057e7baf16",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 69,
+    "palette": 0
+   }
+  },
+  {
+   "id": "063",
+   "species": 63,
+   "form": 0,
+   "sha1": "3500eb2f58470803a688f6c460c81a4d37406f49",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 70,
+    "palette": 2
+   }
+  },
+  {
+   "id": "064",
+   "species": 64,
+   "form": 0,
+   "sha1": "75c3ccfcff082dcd6bf779f13b2115eb41913135",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 71,
+    "palette": 2
+   }
+  },
+  {
+   "id": "065",
+   "species": 65,
+   "form": 0,
+   "sha1": "0e0d565d26e2d082d0c32811f701b0a31f4d36ed",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 72,
+    "palette": 2
+   }
+  },
+  {
+   "id": "066",
+   "species": 66,
+   "form": 0,
+   "sha1": "c6845085dac747df1e79bed7c62fd55dbc5cfcb3",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 73,
+    "palette": 0
+   }
+  },
+  {
+   "id": "067",
+   "species": 67,
+   "form": 0,
+   "sha1": "d5922084cb05b500b0cd3637907e5bc6a59ecf31",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 74,
+    "palette": 2
+   }
+  },
+  {
+   "id": "068",
+   "species": 68,
+   "form": 0,
+   "sha1": "f23c011f0fe63c09903d6688ab0af578858aac6b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 75,
+    "palette": 0
+   }
+  },
+  {
+   "id": "069",
+   "species": 69,
+   "form": 0,
+   "sha1": "d183790424c30075fc1ab923bfb290a1bb09fdd6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 76,
+    "palette": 1
+   }
+  },
+  {
+   "id": "070",
+   "species": 70,
+   "form": 0,
+   "sha1": "be7da2628795ef5c848f6b575e000503bcf344f9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 77,
+    "palette": 1
+   }
+  },
+  {
+   "id": "071",
+   "species": 71,
+   "form": 0,
+   "sha1": "324660f8b226fac0f8f1b2a5b1f32c5a6eba6924",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 78,
+    "palette": 1
+   }
+  },
+  {
+   "id": "072",
+   "species": 72,
+   "form": 0,
+   "sha1": "4a505f941148726756f16af8d2a4b0db14299ca7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 79,
+    "palette": 0
+   }
+  },
+  {
+   "id": "073",
+   "species": 73,
+   "form": 0,
+   "sha1": "2168cdde65579a08190705ccba665f5754034372",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 80,
+    "palette": 0
+   }
+  },
+  {
+   "id": "074",
+   "species": 74,
+   "form": 0,
+   "sha1": "32087030a3b893af805e014ff60df031cc235c15",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 81,
+    "palette": 0
+   }
+  },
+  {
+   "id": "075",
+   "species": 75,
+   "form": 0,
+   "sha1": "5bcb01f3416ad2d4e0b97fbf74b47c669524e2eb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 82,
+    "palette": 0
+   }
+  },
+  {
+   "id": "076",
+   "species": 76,
+   "form": 0,
+   "sha1": "f5778051fdb8443491ceee95009756a4b389cbbf",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 83,
+    "palette": 2
+   }
+  },
+  {
+   "id": "077",
+   "species": 77,
+   "form": 0,
+   "sha1": "8e1254ddfd64aeb452dca8bcd1ddc33602a43165",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 84,
+    "palette": 0
+   }
+  },
+  {
+   "id": "078",
+   "species": 78,
+   "form": 0,
+   "sha1": "35ee6716339fc73b486ba596e6f8c57a64ff386f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 85,
+    "palette": 0
+   }
+  },
+  {
+   "id": "079",
+   "species": 79,
+   "form": 0,
+   "sha1": "091cace2a072d5a9f21feee4838947866d2e9ea6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 86,
+    "palette": 1
+   }
+  },
+  {
+   "id": "080",
+   "species": 80,
+   "form": 0,
+   "sha1": "9286448305aca0f381727bc8cbe0b7bae79f85b2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 87,
+    "palette": 1
+   }
+  },
+  {
+   "id": "081",
+   "species": 81,
+   "form": 0,
+   "sha1": "33ee73aadd2a4879d2b74aadb5dd07fb5a1b3c15",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 88,
+    "palette": 0
+   }
+  },
+  {
+   "id": "082",
+   "species": 82,
+   "form": 0,
+   "sha1": "bf461847a807b46f2a67695c69fe44b1ca3e5118",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 89,
+    "palette": 0
+   }
+  },
+  {
+   "id": "083",
+   "species": 83,
+   "form": 0,
+   "sha1": "4a031ea6cf0a8cfdc27db1b2565d293c9c15c974",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 90,
+    "palette": 1
+   }
+  },
+  {
+   "id": "084",
+   "species": 84,
+   "form": 0,
+   "sha1": "0c11b9d817d0c556caa73fce98f5346ad37dbb64",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 91,
+    "palette": 2
+   }
+  },
+  {
+   "id": "085",
+   "species": 85,
+   "form": 0,
+   "sha1": "66e000d012feea8bfc18b1d643a8d66c64b39328",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 92,
+    "palette": 2
+   }
+  },
+  {
+   "id": "086",
+   "species": 86,
+   "form": 0,
+   "sha1": "1a0a9437cdd35f080041bfc7dd4f09032450ef4b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 93,
+    "palette": 2
+   }
+  },
+  {
+   "id": "087",
+   "species": 87,
+   "form": 0,
+   "sha1": "96c339ad1641a610114d7ccf347f51c7a66d4d9a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 94,
+    "palette": 2
+   }
+  },
+  {
+   "id": "088",
+   "species": 88,
+   "form": 0,
+   "sha1": "1f2094d3d7d64d22ff7593362ff728825a19fd8e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 95,
+    "palette": 2
+   }
+  },
+  {
+   "id": "089",
+   "species": 89,
+   "form": 0,
+   "sha1": "109fd572aff3245dd7eb4ef3c0f1bea89deb934c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 96,
+    "palette": 2
+   }
+  },
+  {
+   "id": "090",
+   "species": 90,
+   "form": 0,
+   "sha1": "d642da1295ffe4ab81bef262393f5e984cd136a0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 97,
+    "palette": 0
+   }
+  },
+  {
+   "id": "091",
+   "species": 91,
+   "form": 0,
+   "sha1": "2a11694885597954beb31c22304dd51506a8698b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 98,
+    "palette": 0
+   }
+  },
+  {
+   "id": "092",
+   "species": 92,
+   "form": 0,
+   "sha1": "55da37b5f1f4a32c518479f9f05b2231a2017092",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 99,
+    "palette": 2
+   }
+  },
+  {
+   "id": "093",
+   "species": 93,
+   "form": 0,
+   "sha1": "64c9002361eeffa202e68890efd5a0565cb82b44",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 100,
+    "palette": 2
+   }
+  },
+  {
+   "id": "094",
+   "species": 94,
+   "form": 0,
+   "sha1": "e7384dbcba6c3ff04317aab714f4866a5f5e6556",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 101,
+    "palette": 2
+   }
+  },
+  {
+   "id": "095",
+   "species": 95,
+   "form": 0,
+   "sha1": "039a7b9ff2ef41f94ba3ee4eb035683000ec6912",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 102,
+    "palette": 2
+   }
+  },
+  {
+   "id": "096",
+   "species": 96,
+   "form": 0,
+   "sha1": "51d53edcb7f4334e81f4903bce56fa25245edf5b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 103,
+    "palette": 2
+   }
+  },
+  {
+   "id": "097",
+   "species": 97,
+   "form": 0,
+   "sha1": "b03ecd169a7b18f3d7e831f3bc278c2be38c0cbd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 104,
+    "palette": 1
+   }
+  },
+  {
+   "id": "098",
+   "species": 98,
+   "form": 0,
+   "sha1": "cd35b9eb025c312a693f56d3329b24ff93001548",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 105,
+    "palette": 0
+   }
+  },
+  {
+   "id": "099",
+   "species": 99,
+   "form": 0,
+   "sha1": "8f047472e428d92e6f231d8080bb07a2ebb99625",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 106,
+    "palette": 0
+   }
+  },
+  {
+   "id": "100",
+   "species": 100,
+   "form": 0,
+   "sha1": "c37190f405fe1a23e4c3c4f2d681b64c08c09463",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 107,
+    "palette": 0
+   }
+  },
+  {
+   "id": "101",
+   "species": 101,
+   "form": 0,
+   "sha1": "4aab99641cc664773e366497a1cb865e8cc5af63",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 108,
+    "palette": 0
+   }
+  },
+  {
+   "id": "102",
+   "species": 102,
+   "form": 0,
+   "sha1": "7742a2e02368b010ca1c25bbe4342ceb771b3a63",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 109,
+    "palette": 0
+   }
+  },
+  {
+   "id": "103",
+   "species": 103,
+   "form": 0,
+   "sha1": "d2df8d1502ad88824ce446420c5b8a9114dd7e32",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 110,
+    "palette": 1
+   }
+  },
+  {
+   "id": "104",
+   "species": 104,
+   "form": 0,
+   "sha1": "59cbac89a32de714eb6a99df727ff02b7030786d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 111,
+    "palette": 1
+   }
+  },
+  {
+   "id": "105",
+   "species": 105,
+   "form": 0,
+   "sha1": "c94a87cc056f31bd3ae967a1e4e28a83b5307088",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 112,
+    "palette": 1
+   }
+  },
+  {
+   "id": "106",
+   "species": 106,
+   "form": 0,
+   "sha1": "80b660bdfe1bd85192bfd36c76ab0a899bca2204",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 113,
+    "palette": 2
+   }
+  },
+  {
+   "id": "107",
+   "species": 107,
+   "form": 0,
+   "sha1": "2c9d5d1d94e92e50724a0ee9213e21b5714d0117",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 114,
+    "palette": 2
+   }
+  },
+  {
+   "id": "108",
+   "species": 108,
+   "form": 0,
+   "sha1": "71f6fdd8edc61e7a660fa4d81e28dad994ee3d55",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 115,
+    "palette": 1
+   }
+  },
+  {
+   "id": "109",
+   "species": 109,
+   "form": 0,
+   "sha1": "c17fce30be1980e0867da67b992141ac487ddb80",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 116,
+    "palette": 2
+   }
+  },
+  {
+   "id": "110",
+   "species": 110,
+   "form": 0,
+   "sha1": "e12a88d8fa6a432b5980668704caf6c9cb801a12",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 117,
+    "palette": 2
+   }
+  },
+  {
+   "id": "111",
+   "species": 111,
+   "form": 0,
+   "sha1": "6b2dfa5336cc6074d1ebc9e1179cc63474863549",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 118,
+    "palette": 0
+   }
+  },
+  {
+   "id": "112",
+   "species": 112,
+   "form": 0,
+   "sha1": "20afae9f44d3da8959bde5ac75ec8fa6e3325c18",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 119,
+    "palette": 1
+   }
+  },
+  {
+   "id": "113",
+   "species": 113,
+   "form": 0,
+   "sha1": "8c7ff8b5af9ed63c62f8f522b2edf8229391b283",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 120,
+    "palette": 0
+   }
+  },
+  {
+   "id": "114",
+   "species": 114,
+   "form": 0,
+   "sha1": "5a2de02d9749bc36b7d631a48aa4f5de1f4c1120",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 121,
+    "palette": 0
+   }
+  },
+  {
+   "id": "115",
+   "species": 115,
+   "form": 0,
+   "sha1": "a8bb8d2b598b61aaf4f367d3a8674bab8248df25",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 122,
+    "palette": 2
+   }
+  },
+  {
+   "id": "116",
+   "species": 116,
+   "form": 0,
+   "sha1": "b06353c58c66077059e1a709c23a3bd0cd98cebc",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 123,
+    "palette": 0
+   }
+  },
+  {
+   "id": "117",
+   "species": 117,
+   "form": 0,
+   "sha1": "bb9555675ac365da3a6a02ccaf926a6856629257",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 124,
+    "palette": 0
+   }
+  },
+  {
+   "id": "118",
+   "species": 118,
+   "form": 0,
+   "sha1": "3df609994118ab6e1a5788dc5a6cfa35bd28cc53",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 125,
+    "palette": 0
+   }
+  },
+  {
+   "id": "119",
+   "species": 119,
+   "form": 0,
+   "sha1": "05265a451b104903764f5449b00a758f84ea506a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 126,
+    "palette": 0
+   }
+  },
+  {
+   "id": "120",
+   "species": 120,
+   "form": 0,
+   "sha1": "4b689101168328aa7fc54cc03d4f3417fcde8b10",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 127,
+    "palette": 2
+   }
+  },
+  {
+   "id": "121",
+   "species": 121,
+   "form": 0,
+   "sha1": "07b2c4923d1c2a754cbf7a3a6f490b2722ba0546",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 128,
+    "palette": 2
+   }
+  },
+  {
+   "id": "122",
+   "species": 122,
+   "form": 0,
+   "sha1": "f456ecbd198439cc60a4a6ca44727ba63ae4b6cc",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 129,
+    "palette": 0
+   }
+  },
+  {
+   "id": "123",
+   "species": 123,
+   "form": 0,
+   "sha1": "3c1d4f7719aa848127768a69056b2a5370c5a58b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 130,
+    "palette": 1
+   }
+  },
+  {
+   "id": "124",
+   "species": 124,
+   "form": 0,
+   "sha1": "68866fc503518ec88181ea4836968d60986888d5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 131,
+    "palette": 2
+   }
+  },
+  {
+   "id": "125",
+   "species": 125,
+   "form": 0,
+   "sha1": "96a96bf5f845b9e3e05b81678b700149a2b08859",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 132,
+    "palette": 1
+   }
+  },
+  {
+   "id": "126",
+   "species": 126,
+   "form": 0,
+   "sha1": "76b8998ad18dd6880edf2561d041079a12b6d746",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 133,
+    "palette": 0
+   }
+  },
+  {
+   "id": "127",
+   "species": 127,
+   "form": 0,
+   "sha1": "3ea21dadf7c950f674b004ed05b82b7dca230fa0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 134,
+    "palette": 2
+   }
+  },
+  {
+   "id": "128",
+   "species": 128,
+   "form": 0,
+   "sha1": "dcb5f34854144d4114420cf1eb8ba618e5ae7d7f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 135,
+    "palette": 2
+   }
+  },
+  {
+   "id": "129",
+   "species": 129,
+   "form": 0,
+   "sha1": "9a54519750f1d6c359928dc38b1dc12876d3a17b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 136,
+    "palette": 0
+   }
+  },
+  {
+   "id": "130",
+   "species": 130,
+   "form": 0,
+   "sha1": "891fb8ccb52cafd73a4b81ff73d56f3cbd21c6cb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 137,
+    "palette": 0
+   }
+  },
+  {
+   "id": "131",
+   "species": 131,
+   "form": 0,
+   "sha1": "bed5feb33b3f71863a1087f7a93e8bc274b7a482",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 138,
+    "palette": 0
+   }
+  },
+  {
+   "id": "132",
+   "species": 132,
+   "form": 0,
+   "sha1": "a1dbf54d55a9400484d59a397eb7e644b0ea13ea",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 139,
+    "palette": 2
+   }
+  },
+  {
+   "id": "133",
+   "species": 133,
+   "form": 0,
+   "sha1": "f61546c8693b63aa627a2e478652000689c8e493",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 140,
+    "palette": 2
+   }
+  },
+  {
+   "id": "134",
+   "species": 134,
+   "form": 0,
+   "sha1": "594053bf4b77f7260067b45b6383bc5c4abe7f9c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 141,
+    "palette": 0
+   }
+  },
+  {
+   "id": "135",
+   "species": 135,
+   "form": 0,
+   "sha1": "8889889c6c1c37e27d412c9f17e0406237e45227",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 142,
+    "palette": 0
+   }
+  },
+  {
+   "id": "136",
+   "species": 136,
+   "form": 0,
+   "sha1": "e583386cb378a46d12332fda21141340909e86a8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 143,
+    "palette": 0
+   }
+  },
+  {
+   "id": "137",
+   "species": 137,
+   "form": 0,
+   "sha1": "0d05a1fd841301f8223ceaef06719cad096f70d7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 144,
+    "palette": 0
+   }
+  },
+  {
+   "id": "138",
+   "species": 138,
+   "form": 0,
+   "sha1": "26e10c0f6b36f2e066edc087d684d50e7bfd8ba4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 145,
+    "palette": 0
+   }
+  },
+  {
+   "id": "139",
+   "species": 139,
+   "form": 0,
+   "sha1": "2d7ab046513d257eb14a3c82a29670a284f4c160",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 146,
+    "palette": 0
+   }
+  },
+  {
+   "id": "140",
+   "species": 140,
+   "form": 0,
+   "sha1": "22d9b9e29f5991078927f0d4ca3829832987896c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 147,
+    "palette": 1
+   }
+  },
+  {
+   "id": "141",
+   "species": 141,
+   "form": 0,
+   "sha1": "e626798949665a92b06d8138e99aa12271b691cd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 148,
+    "palette": 2
+   }
+  },
+  {
+   "id": "142",
+   "species": 142,
+   "form": 0,
+   "sha1": "86db9cf52fb5c09f7ad63adb882b6f38c42d26e9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 149,
+    "palette": 2
+   }
+  },
+  {
+   "id": "143",
+   "species": 143,
+   "form": 0,
+   "sha1": "a17f416aa2e0777b117d74ea77925715cf18bed0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 150,
+    "palette": 2
+   }
+  },
+  {
+   "id": "144",
+   "species": 144,
+   "form": 0,
+   "sha1": "f5981a31e46ffb1991f7205be3011d89f8e190cd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 151,
+    "palette": 0
+   }
+  },
+  {
+   "id": "145",
+   "species": 145,
+   "form": 0,
+   "sha1": "0d57a6dfe5bbbaecb7bb7b91df4d7dd4f0de7d00",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 152,
+    "palette": 0
+   }
+  },
+  {
+   "id": "146",
+   "species": 146,
+   "form": 0,
+   "sha1": "39028d4309b4f7a374c9a98bb67e82c7e7299e6f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 153,
+    "palette": 0
+   }
+  },
+  {
+   "id": "147",
+   "species": 147,
+   "form": 0,
+   "sha1": "663264de6302a0f0bb24862fccc59fbef6d75bc5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 154,
+    "palette": 0
+   }
+  },
+  {
+   "id": "148",
+   "species": 148,
+   "form": 0,
+   "sha1": "c565f8a6f30080977f4c193b5628450ba376d4d0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 155,
+    "palette": 0
+   }
+  },
+  {
+   "id": "149",
+   "species": 149,
+   "form": 0,
+   "sha1": "aae8aa68fdbf9ad940a322e48425c5f90f83a784",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 156,
+    "palette": 0
+   }
+  },
+  {
+   "id": "150",
+   "species": 150,
+   "form": 0,
+   "sha1": "62059c175b86bfac9496654309fb405159e8d842",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 157,
+    "palette": 2
+   }
+  },
+  {
+   "id": "151",
+   "species": 151,
+   "form": 0,
+   "sha1": "e846dcb81adc874733610c1cd92c424ed4c3cb5f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 158,
+    "palette": 0
+   }
+  },
+  {
+   "id": "152",
+   "species": 152,
+   "form": 0,
+   "sha1": "8b1a06b025d55d71b572c335d8983cab318820e7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 159,
+    "palette": 1
+   }
+  },
+  {
+   "id": "153",
+   "species": 153,
+   "form": 0,
+   "sha1": "f371308620d5343c272ce0ffbc59ec2141b4a592",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 160,
+    "palette": 1
+   }
+  },
+  {
+   "id": "154",
+   "species": 154,
+   "form": 0,
+   "sha1": "73620f5dacaaffbdc45057cacad142a695f91a56",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 161,
+    "palette": 1
+   }
+  },
+  {
+   "id": "155",
+   "species": 155,
+   "form": 0,
+   "sha1": "090c2640e8e99b48cbc4803b91b8d8ffb4d7dff7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 162,
+    "palette": 0
+   }
+  },
+  {
+   "id": "156",
+   "species": 156,
+   "form": 0,
+   "sha1": "304f2edf7f54aff9313abfe840ba0e85ef1616cf",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 163,
+    "palette": 0
+   }
+  },
+  {
+   "id": "157",
+   "species": 157,
+   "form": 0,
+   "sha1": "891ec4e3497df0f62a8bd4adca625b643b1df7c6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 164,
+    "palette": 0
+   }
+  },
+  {
+   "id": "158",
+   "species": 158,
+   "form": 0,
+   "sha1": "132a6124935efb206782a357b3d341082d5dceff",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 165,
+    "palette": 0
+   }
+  },
+  {
+   "id": "159",
+   "species": 159,
+   "form": 0,
+   "sha1": "306b97718a975c946933e9e5150b6c3208bd8aa4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 166,
+    "palette": 0
+   }
+  },
+  {
+   "id": "160",
+   "species": 160,
+   "form": 0,
+   "sha1": "faec7b936f162c40de12ebd1c7ffd4a64511eeb4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 167,
+    "palette": 0
+   }
+  },
+  {
+   "id": "161",
+   "species": 161,
+   "form": 0,
+   "sha1": "4d51c7b3774d8d6a7c67c39c26f66314a8a8f7c8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 168,
+    "palette": 2
+   }
+  },
+  {
+   "id": "162",
+   "species": 162,
+   "form": 0,
+   "sha1": "5d64db07ad94b8dcd1899c0c5af3eb5ee67a79e5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 169,
+    "palette": 2
+   }
+  },
+  {
+   "id": "163",
+   "species": 163,
+   "form": 0,
+   "sha1": "f6c170d709df488d8d606e48faa2eb6d02d8ce95",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 170,
+    "palette": 2
+   }
+  },
+  {
+   "id": "164",
+   "species": 164,
+   "form": 0,
+   "sha1": "5a363c02836eb0e5770ffec9607154817aad45d4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 171,
+    "palette": 2
+   }
+  },
+  {
+   "id": "165",
+   "species": 165,
+   "form": 0,
+   "sha1": "aad59814184512a0bfb2ad2504b874e3d8dffe6a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 172,
+    "palette": 0
+   }
+  },
+  {
+   "id": "166",
+   "species": 166,
+   "form": 0,
+   "sha1": "92fd761ae3be4aa3a9609c6386fac1a5cbd2010e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 173,
+    "palette": 0
+   }
+  },
+  {
+   "id": "167",
+   "species": 167,
+   "form": 0,
+   "sha1": "f51944c6761312b3a2871491ea3fec73f1fbefb0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 174,
+    "palette": 1
+   }
+  },
+  {
+   "id": "168",
+   "species": 168,
+   "form": 0,
+   "sha1": "8a2c4eb0d14fede02af23a4d49d933f7c955ee2e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 175,
+    "palette": 0
+   }
+  },
+  {
+   "id": "169",
+   "species": 169,
+   "form": 0,
+   "sha1": "65b222a2e764e7d88771693daa46f99cc904c436",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 176,
+    "palette": 2
+   }
+  },
+  {
+   "id": "170",
+   "species": 170,
+   "form": 0,
+   "sha1": "72a3d4786b69021561bfac0f94700ed59ac72ce1",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 177,
+    "palette": 0
+   }
+  },
+  {
+   "id": "171",
+   "species": 171,
+   "form": 0,
+   "sha1": "65e787892dca6119d20ef2f1f02c646c3779d53c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 178,
+    "palette": 0
+   }
+  },
+  {
+   "id": "172",
+   "species": 172,
+   "form": 0,
+   "sha1": "7b9821660d7b11f9b5941567500bac7f02580d91",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 179,
+    "palette": 1
+   }
+  },
+  {
+   "id": "173",
+   "species": 173,
+   "form": 0,
+   "sha1": "d6d8cdb8f15b1cf6a597b1b86c9c1d862a262c87",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 180,
+    "palette": 0
+   }
+  },
+  {
+   "id": "174",
+   "species": 174,
+   "form": 0,
+   "sha1": "f1cb6ad7d3f2d5ca618029d30569f51f66fa19af",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 181,
+    "palette": 1
+   }
+  },
+  {
+   "id": "175",
+   "species": 175,
+   "form": 0,
+   "sha1": "aa8d6a00fd3fa85e64a64330d20f2e4292e40678",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 182,
+    "palette": 0
+   }
+  },
+  {
+   "id": "176",
+   "species": 176,
+   "form": 0,
+   "sha1": "c28657e81d0b8f77e2e62d8016b3e6f5d6c46678",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 183,
+    "palette": 0
+   }
+  },
+  {
+   "id": "177",
+   "species": 177,
+   "form": 0,
+   "sha1": "705c72181e9362af7793d80b7f3ec33ab7bba7f4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 184,
+    "palette": 1
+   }
+  },
+  {
+   "id": "178",
+   "species": 178,
+   "form": 0,
+   "sha1": "49d2a3efaf4277e1d5cc518d12e545cad02c81f7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 185,
+    "palette": 1
+   }
+  },
+  {
+   "id": "179",
+   "species": 179,
+   "form": 0,
+   "sha1": "8cc525ef7530f83c1ca4ba6467dccd5ae99d8e15",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 186,
+    "palette": 0
+   }
+  },
+  {
+   "id": "180",
+   "species": 180,
+   "form": 0,
+   "sha1": "36d5a091cf5f12a7ed9106ee06dfccc3889efb2e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 187,
+    "palette": 0
+   }
+  },
+  {
+   "id": "181",
+   "species": 181,
+   "form": 0,
+   "sha1": "885c5bee2b4b3e56fd35a138be4951133bf982da",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 188,
+    "palette": 0
+   }
+  },
+  {
+   "id": "182",
+   "species": 182,
+   "form": 0,
+   "sha1": "cbb75d60b3a889dd9d5b2a379329034132bb600f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 189,
+    "palette": 1
+   }
+  },
+  {
+   "id": "183",
+   "species": 183,
+   "form": 0,
+   "sha1": "40b1df36434775acc5172b69d7f28c4d91c269fe",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 190,
+    "palette": 0
+   }
+  },
+  {
+   "id": "184",
+   "species": 184,
+   "form": 0,
+   "sha1": "b28a7e3da1f4925d49167d2db6371bdbd92bdd4c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 191,
+    "palette": 0
+   }
+  },
+  {
+   "id": "185",
+   "species": 185,
+   "form": 0,
+   "sha1": "32d6597ac80911ab657666f816355956333e1a64",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 192,
+    "palette": 1
+   }
+  },
+  {
+   "id": "186",
+   "species": 186,
+   "form": 0,
+   "sha1": "4e122224a07c03ec77466fdfb6b673ffa5217111",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 193,
+    "palette": 1
+   }
+  },
+  {
+   "id": "187",
+   "species": 187,
+   "form": 0,
+   "sha1": "689f2a67b3dd67a4877c3862044469f91590a55e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 194,
+    "palette": 1
+   }
+  },
+  {
+   "id": "188",
+   "species": 188,
+   "form": 0,
+   "sha1": "a2db4d0b60a8782b94ce74b6905477de833499bc",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 195,
+    "palette": 1
+   }
+  },
+  {
+   "id": "189",
+   "species": 189,
+   "form": 0,
+   "sha1": "cb2cb8e10e40e2b43a32aed9a65053c2bbbd2855",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 196,
+    "palette": 0
+   }
+  },
+  {
+   "id": "190",
+   "species": 190,
+   "form": 0,
+   "sha1": "1ccdad75b141b3003a8535cf5061499a92f87820",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 197,
+    "palette": 2
+   }
+  },
+  {
+   "id": "191",
+   "species": 191,
+   "form": 0,
+   "sha1": "1ecd9bd9dfaf5b3e20cf2cd5a9c254c900208a81",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 198,
+    "palette": 1
+   }
+  },
+  {
+   "id": "192",
+   "species": 192,
+   "form": 0,
+   "sha1": "1a584cd62ffd256212468184930bd8ba6b63bc19",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 199,
+    "palette": 1
+   }
+  },
+  {
+   "id": "193",
+   "species": 193,
+   "form": 0,
+   "sha1": "07a61d326e7229fd2fa22a09d9c325889c829ac7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 200,
+    "palette": 1
+   }
+  },
+  {
+   "id": "194",
+   "species": 194,
+   "form": 0,
+   "sha1": "60aa85d6a2ae0239a8eb1c658fd4b7c30afa6f49",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 201,
+    "palette": 0
+   }
+  },
+  {
+   "id": "195",
+   "species": 195,
+   "form": 0,
+   "sha1": "24e299ea4c140c4ee27919dab1c04293986c8389",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 202,
+    "palette": 0
+   }
+  },
+  {
+   "id": "196",
+   "species": 196,
+   "form": 0,
+   "sha1": "c7938c9f79761c9ebcb7a2780bd9db296b4ef51d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 203,
+    "palette": 2
+   }
+  },
+  {
+   "id": "197",
+   "species": 197,
+   "form": 0,
+   "sha1": "2753d3ed10d1455da38ed70fef294a57975912b4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 204,
+    "palette": 2
+   }
+  },
+  {
+   "id": "198",
+   "species": 198,
+   "form": 0,
+   "sha1": "51ebcc7c24134b7c4e3176e8bf2f24b38ee57c3e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 205,
+    "palette": 0
+   }
+  },
+  {
+   "id": "199",
+   "species": 199,
+   "form": 0,
+   "sha1": "9d42c6dcb9ba8c3fd03a463cc84d1a95c3e741f3",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 206,
+    "palette": 1
+   }
+  },
+  {
+   "id": "200",
+   "species": 200,
+   "form": 0,
+   "sha1": "5c50aabe495772d730efc16b3059f778af6b8e88",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 207,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201",
+   "species": 201,
+   "form": 0,
+   "sha1": "4694a49e27a7ffd1b33a43c7bd0a71531dafcc66",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 208,
+    "palette": 0
+   }
+  },
+  {
+   "id": "202",
+   "species": 202,
+   "form": 0,
+   "sha1": "b33c6a77ee62bf2f55f84ce515566389981d1713",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 209,
+    "palette": 0
+   }
+  },
+  {
+   "id": "203",
+   "species": 203,
+   "form": 0,
+   "sha1": "3e40f389a57ecacbbad33a5068c641c5965b1d25",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 210,
+    "palette": 2
+   }
+  },
+  {
+   "id": "204",
+   "species": 204,
+   "form": 0,
+   "sha1": "63a31ccf8e373bfce9187f4a8c79a5ed164a2cd4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 211,
+    "palette": 0
+   }
+  },
+  {
+   "id": "205",
+   "species": 205,
+   "form": 0,
+   "sha1": "2230dc2e2c384df8e26ba01232976d0d0d7a89cd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 212,
+    "palette": 2
+   }
+  },
+  {
+   "id": "206",
+   "species": 206,
+   "form": 0,
+   "sha1": "2c1ed71e7666d309557988ed783ad2e90644b7a0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 213,
+    "palette": 0
+   }
+  },
+  {
+   "id": "207",
+   "species": 207,
+   "form": 0,
+   "sha1": "0529679f100d8cc4bfaedf68ac366338f69232cb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 214,
+    "palette": 2
+   }
+  },
+  {
+   "id": "208",
+   "species": 208,
+   "form": 0,
+   "sha1": "64b1fc1a418e9fe328ec8fa559c391b60a2d307d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 215,
+    "palette": 1
+   }
+  },
+  {
+   "id": "209",
+   "species": 209,
+   "form": 0,
+   "sha1": "5bcd342cacb77be115006a39bd81eb63238f1087",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 216,
+    "palette": 0
+   }
+  },
+  {
+   "id": "210",
+   "species": 210,
+   "form": 0,
+   "sha1": "96c13643ab4ba40f5ed0149cbdf1af3e5536b63b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 217,
+    "palette": 2
+   }
+  },
+  {
+   "id": "211",
+   "species": 211,
+   "form": 0,
+   "sha1": "f757b57ec5d4494aca0caa5a6379901a0cf8538b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 218,
+    "palette": 0
+   }
+  },
+  {
+   "id": "212",
+   "species": 212,
+   "form": 0,
+   "sha1": "93b0340382c8851d1875295ca780c2de3abd2a7e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 219,
+    "palette": 0
+   }
+  },
+  {
+   "id": "213",
+   "species": 213,
+   "form": 0,
+   "sha1": "621905a257d75655640b32a2d4056854c18879f8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 220,
+    "palette": 1
+   }
+  },
+  {
+   "id": "214",
+   "species": 214,
+   "form": 0,
+   "sha1": "2ecf7cb8695be7dac713182fedce2313cfcb3d1e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 221,
+    "palette": 0
+   }
+  },
+  {
+   "id": "215",
+   "species": 215,
+   "form": 0,
+   "sha1": "f790a1365be44bce5d431cca20ac4271754ae2bb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 222,
+    "palette": 0
+   }
+  },
+  {
+   "id": "216",
+   "species": 216,
+   "form": 0,
+   "sha1": "f81bb93ca0d191aac7a87b3c09edec26ca01e01c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 223,
+    "palette": 0
+   }
+  },
+  {
+   "id": "217",
+   "species": 217,
+   "form": 0,
+   "sha1": "f27bd9a58f14b5fcb514d4ca54a719825d5b3ca5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 224,
+    "palette": 2
+   }
+  },
+  {
+   "id": "218",
+   "species": 218,
+   "form": 0,
+   "sha1": "cb47c2f6690cec0ebc3081d5bc0e4d65de166ade",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 225,
+    "palette": 0
+   }
+  },
+  {
+   "id": "219",
+   "species": 219,
+   "form": 0,
+   "sha1": "936d041a294e312e9a7761fe454e30d441a10e91",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 226,
+    "palette": 0
+   }
+  },
+  {
+   "id": "220",
+   "species": 220,
+   "form": 0,
+   "sha1": "5d45e864de4af83ec92f59aac11f38bee30df3d2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 227,
+    "palette": 2
+   }
+  },
+  {
+   "id": "221",
+   "species": 221,
+   "form": 0,
+   "sha1": "4a853f6545f633c85ac1134760440593f09ee6b7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 228,
+    "palette": 2
+   }
+  },
+  {
+   "id": "222",
+   "species": 222,
+   "form": 0,
+   "sha1": "04b93a00d4a4370977e507312634e8e06f3ee6ca",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 229,
+    "palette": 0
+   }
+  },
+  {
+   "id": "223",
+   "species": 223,
+   "form": 0,
+   "sha1": "98a6dd3fe47f81e103251bfa94b6ba6340a44e63",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 230,
+    "palette": 0
+   }
+  },
+  {
+   "id": "224",
+   "species": 224,
+   "form": 0,
+   "sha1": "272529dae6d9075d1d6c744043bfc23a412ee84b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 231,
+    "palette": 0
+   }
+  },
+  {
+   "id": "225",
+   "species": 225,
+   "form": 0,
+   "sha1": "698fbde4745578acad98f1427e785ffd32aeac5d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 232,
+    "palette": 0
+   }
+  },
+  {
+   "id": "226",
+   "species": 226,
+   "form": 0,
+   "sha1": "dc3bac9633422267fcbc7d2bfe51401994f5eefe",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 233,
+    "palette": 0
+   }
+  },
+  {
+   "id": "227",
+   "species": 227,
+   "form": 0,
+   "sha1": "86b6b50eee3153a36bc047c89f842e009684cba9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 234,
+    "palette": 0
+   }
+  },
+  {
+   "id": "228",
+   "species": 228,
+   "form": 0,
+   "sha1": "fd40f2ae40dc8a3962b80c845c94d3c0c1945253",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 235,
+    "palette": 0
+   }
+  },
+  {
+   "id": "229",
+   "species": 229,
+   "form": 0,
+   "sha1": "d8a13da27aab736420c408df6e98f68d507a8d9c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 236,
+    "palette": 0
+   }
+  },
+  {
+   "id": "230",
+   "species": 230,
+   "form": 0,
+   "sha1": "e36103166ba7523997b8e6a88b8821b42d931eeb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 237,
+    "palette": 0
+   }
+  },
+  {
+   "id": "231",
+   "species": 231,
+   "form": 0,
+   "sha1": "76d8606cb9d5d9690ca619f6a6d191631601d0c1",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 238,
+    "palette": 0
+   }
+  },
+  {
+   "id": "232",
+   "species": 232,
+   "form": 0,
+   "sha1": "f08d08df6b2b37302beb8bc96378e4e5078e7d63",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 239,
+    "palette": 0
+   }
+  },
+  {
+   "id": "233",
+   "species": 233,
+   "form": 0,
+   "sha1": "f13fbb7d467737949517e090022b513045c87756",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 240,
+    "palette": 0
+   }
+  },
+  {
+   "id": "234",
+   "species": 234,
+   "form": 0,
+   "sha1": "a5c99860d03676bafc8ae881809f2a0adc2aa884",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 241,
+    "palette": 2
+   }
+  },
+  {
+   "id": "235",
+   "species": 235,
+   "form": 0,
+   "sha1": "585b8c373141a86a008be7e42f878f5fa1f7ecf1",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 242,
+    "palette": 1
+   }
+  },
+  {
+   "id": "236",
+   "species": 236,
+   "form": 0,
+   "sha1": "82ce78d432531ed6580b7539c82326b16aa84085",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 243,
+    "palette": 2
+   }
+  },
+  {
+   "id": "237",
+   "species": 237,
+   "form": 0,
+   "sha1": "fe09a682b68c704e66a4c0475ab9a9f9bdf6575b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 244,
+    "palette": 2
+   }
+  },
+  {
+   "id": "238",
+   "species": 238,
+   "form": 0,
+   "sha1": "663436a924c24373b31787e78f4ea7338bf3fd1a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 245,
+    "palette": 1
+   }
+  },
+  {
+   "id": "239",
+   "species": 239,
+   "form": 0,
+   "sha1": "8f26556fd16216d0aa4b3d7f561d21854a81c8d8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 246,
+    "palette": 1
+   }
+  },
+  {
+   "id": "240",
+   "species": 240,
+   "form": 0,
+   "sha1": "ec484c91f40df7a89b32e6273470551f50a7e499",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 247,
+    "palette": 1
+   }
+  },
+  {
+   "id": "241",
+   "species": 241,
+   "form": 0,
+   "sha1": "97b2345a5ed52670b2db9d4e902a8d5eba4f86fa",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 248,
+    "palette": 0
+   }
+  },
+  {
+   "id": "242",
+   "species": 242,
+   "form": 0,
+   "sha1": "1b328219b02400c66dc53afde0ab26f5acfa2783",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 249,
+    "palette": 1
+   }
+  },
+  {
+   "id": "243",
+   "species": 243,
+   "form": 0,
+   "sha1": "8653cd17607487034d1d1bc77bd1a2c3d6c44d36",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 250,
+    "palette": 2
+   }
+  },
+  {
+   "id": "244",
+   "species": 244,
+   "form": 0,
+   "sha1": "232ee5d31441be1ffec21643e7c26d5889501d5d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 251,
+    "palette": 2
+   }
+  },
+  {
+   "id": "245",
+   "species": 245,
+   "form": 0,
+   "sha1": "45a4a722cda6f3c968605f05ed2f5fd27d557acc",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 252,
+    "palette": 2
+   }
+  },
+  {
+   "id": "246",
+   "species": 246,
+   "form": 0,
+   "sha1": "4445624386405e3e33d84da99bf5b113cc186074",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 253,
+    "palette": 1
+   }
+  },
+  {
+   "id": "247",
+   "species": 247,
+   "form": 0,
+   "sha1": "dd5633dc38c4094f8507fb6c528fd3320c651f97",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 254,
+    "palette": 1
+   }
+  },
+  {
+   "id": "248",
+   "species": 248,
+   "form": 0,
+   "sha1": "28edde066d0b5202fbabb6711894b2e1c42de450",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 255,
+    "palette": 1
+   }
+  },
+  {
+   "id": "249",
+   "species": 249,
+   "form": 0,
+   "sha1": "eb21d61b1562b504862e17012717b450a7637b10",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 256,
+    "palette": 0
+   }
+  },
+  {
+   "id": "250",
+   "species": 250,
+   "form": 0,
+   "sha1": "e5587b525911efa6eac95e31550efc8c2c476bcb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 257,
+    "palette": 1
+   }
+  },
+  {
+   "id": "251",
+   "species": 251,
+   "form": 0,
+   "sha1": "0058fbd1d6dda6e43275430a3f8589216988e8e5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 258,
+    "palette": 1
+   }
+  },
+  {
+   "id": "252",
+   "species": 252,
+   "form": 0,
+   "sha1": "5caf56c4b15c74099e495123f4f5dc3a94fe63bc",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 259,
+    "palette": 1
+   }
+  },
+  {
+   "id": "253",
+   "species": 253,
+   "form": 0,
+   "sha1": "75e68ec6aad614e2c6ebbbd171c5e005636c8eec",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 260,
+    "palette": 1
+   }
+  },
+  {
+   "id": "254",
+   "species": 254,
+   "form": 0,
+   "sha1": "5ce63ecff8a54cf9a36b678010262463b869f538",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 261,
+    "palette": 1
+   }
+  },
+  {
+   "id": "255",
+   "species": 255,
+   "form": 0,
+   "sha1": "fb20c09264c26ba09232217034a6e7df02ba5246",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 262,
+    "palette": 0
+   }
+  },
+  {
+   "id": "256",
+   "species": 256,
+   "form": 0,
+   "sha1": "2a4a1ef9de6fdc5e4aa8096e004bb4401be60669",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 263,
+    "palette": 0
+   }
+  },
+  {
+   "id": "257",
+   "species": 257,
+   "form": 0,
+   "sha1": "61aecb7f8793748114154d2e8ab774d9643a0f5e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 264,
+    "palette": 0
+   }
+  },
+  {
+   "id": "258",
+   "species": 258,
+   "form": 0,
+   "sha1": "2900ecfb21bda9f7cef78d18dd6bc64cca07354c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 265,
+    "palette": 0
+   }
+  },
+  {
+   "id": "259",
+   "species": 259,
+   "form": 0,
+   "sha1": "3bdd33fbd554aff04cfbaa53659f41725951ba29",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 266,
+    "palette": 0
+   }
+  },
+  {
+   "id": "260",
+   "species": 260,
+   "form": 0,
+   "sha1": "20731ffccd0fe274c7fcaf2ec919bd15ec826f56",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 267,
+    "palette": 0
+   }
+  },
+  {
+   "id": "261",
+   "species": 261,
+   "form": 0,
+   "sha1": "6a2c82d7be94965a4ca33088993652e8f6acbca6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 268,
+    "palette": 2
+   }
+  },
+  {
+   "id": "262",
+   "species": 262,
+   "form": 0,
+   "sha1": "714319b6ca6a116ff7dd2bd33402eb0adeb2942a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 269,
+    "palette": 2
+   }
+  },
+  {
+   "id": "263",
+   "species": 263,
+   "form": 0,
+   "sha1": "eb98517953be7f5b7a1cf330b2d34318e26e8e2a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 270,
+    "palette": 2
+   }
+  },
+  {
+   "id": "264",
+   "species": 264,
+   "form": 0,
+   "sha1": "ff82936141390297b8c16114523a43bbe1ee9c5f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 271,
+    "palette": 2
+   }
+  },
+  {
+   "id": "265",
+   "species": 265,
+   "form": 0,
+   "sha1": "023a0fee942ae33247a51b763733900e7e3e7a33",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 272,
+    "palette": 0
+   }
+  },
+  {
+   "id": "266",
+   "species": 266,
+   "form": 0,
+   "sha1": "b0fa3ceb573e91c11bf5b84614059c24f62b6ddb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 273,
+    "palette": 2
+   }
+  },
+  {
+   "id": "267",
+   "species": 267,
+   "form": 0,
+   "sha1": "b6043fbdfc4ef079999d08b2c261b65ca2586a51",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 274,
+    "palette": 0
+   }
+  },
+  {
+   "id": "268",
+   "species": 268,
+   "form": 0,
+   "sha1": "7dd8df0012ffd0a184ec6c16aeeaa70010a2fee5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 275,
+    "palette": 2
+   }
+  },
+  {
+   "id": "269",
+   "species": 269,
+   "form": 0,
+   "sha1": "4f2ad4d71cc39fd38d5d08f2780cf523d4185dbb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 276,
+    "palette": 1
+   }
+  },
+  {
+   "id": "270",
+   "species": 270,
+   "form": 0,
+   "sha1": "0de0758853224c7608080931c0304d3c6d5d7d07",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 277,
+    "palette": 0
+   }
+  },
+  {
+   "id": "271",
+   "species": 271,
+   "form": 0,
+   "sha1": "c6e13c5cd84aa5af0433d50f31df4d3df7095802",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 278,
+    "palette": 1
+   }
+  },
+  {
+   "id": "272",
+   "species": 272,
+   "form": 0,
+   "sha1": "a8d598932f68e592641a5b7e1c29ce57e0648de8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 279,
+    "palette": 1
+   }
+  },
+  {
+   "id": "273",
+   "species": 273,
+   "form": 0,
+   "sha1": "cee5483288331799a63357e28f2d70966b4c9453",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 280,
+    "palette": 1
+   }
+  },
+  {
+   "id": "274",
+   "species": 274,
+   "form": 0,
+   "sha1": "59f1d154666a6a48d5fa5a8a26f988ba6f8d1211",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 281,
+    "palette": 1
+   }
+  },
+  {
+   "id": "275",
+   "species": 275,
+   "form": 0,
+   "sha1": "302c6e3a5e6204681245cfae9f40446f6367232b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 282,
+    "palette": 1
+   }
+  },
+  {
+   "id": "276",
+   "species": 276,
+   "form": 0,
+   "sha1": "21eea3f24e28631a07ad5d644d0fe08930d7e4f0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 283,
+    "palette": 0
+   }
+  },
+  {
+   "id": "277",
+   "species": 277,
+   "form": 0,
+   "sha1": "392be965be801bc6e92e81f73cebab3f452d296f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 284,
+    "palette": 0
+   }
+  },
+  {
+   "id": "278",
+   "species": 278,
+   "form": 0,
+   "sha1": "826adb9162b53fa3c7b3e89c2fc1752456659496",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 285,
+    "palette": 0
+   }
+  },
+  {
+   "id": "279",
+   "species": 279,
+   "form": 0,
+   "sha1": "b91713e32cb12ee8d8923573179e3dbc33eae700",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 286,
+    "palette": 0
+   }
+  },
+  {
+   "id": "280",
+   "species": 280,
+   "form": 0,
+   "sha1": "d7cd7eec9945707e97935c8231b7d1e4295166bd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 287,
+    "palette": 1
+   }
+  },
+  {
+   "id": "281",
+   "species": 281,
+   "form": 0,
+   "sha1": "a8e2672618fd072916906a6a8aed5c0abcdd0ec4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 288,
+    "palette": 1
+   }
+  },
+  {
+   "id": "282",
+   "species": 282,
+   "form": 0,
+   "sha1": "b0243263cef1628bdfaac31b386d2f1d0caf9189",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 289,
+    "palette": 1
+   }
+  },
+  {
+   "id": "283",
+   "species": 283,
+   "form": 0,
+   "sha1": "e371d5e957427a7b7a4ef82459b5760f6f00be33",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 290,
+    "palette": 0
+   }
+  },
+  {
+   "id": "284",
+   "species": 284,
+   "form": 0,
+   "sha1": "78952f7095c9c055041433a21994bb1797c463a7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 291,
+    "palette": 0
+   }
+  },
+  {
+   "id": "285",
+   "species": 285,
+   "form": 0,
+   "sha1": "a9d43e4c516522c10fe979f53f3681d417c7e3fd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 292,
+    "palette": 1
+   }
+  },
+  {
+   "id": "286",
+   "species": 286,
+   "form": 0,
+   "sha1": "a05c3e3f0e3eab41af29b416b97e03cc2e9f272b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 293,
+    "palette": 1
+   }
+  },
+  {
+   "id": "287",
+   "species": 287,
+   "form": 0,
+   "sha1": "556e778b949b207bc529c8bc353423fd780e7623",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 294,
+    "palette": 2
+   }
+  },
+  {
+   "id": "288",
+   "species": 288,
+   "form": 0,
+   "sha1": "296ae148d51b429295dbe533b1f3e7122e1d67e2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 295,
+    "palette": 2
+   }
+  },
+  {
+   "id": "289",
+   "species": 289,
+   "form": 0,
+   "sha1": "557fda7e8bb63643e8522783eca334e594e81466",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 296,
+    "palette": 2
+   }
+  },
+  {
+   "id": "290",
+   "species": 290,
+   "form": 0,
+   "sha1": "4f4bf1853cd0b5929db9554cdc8347b17708f3f6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 297,
+    "palette": 1
+   }
+  },
+  {
+   "id": "291",
+   "species": 291,
+   "form": 0,
+   "sha1": "3487decf89e5165b86d5f24d025c52e3ed91eed2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 298,
+    "palette": 1
+   }
+  },
+  {
+   "id": "292",
+   "species": 292,
+   "form": 0,
+   "sha1": "cb816041254cf9c7f0f1147373e83cb312f4d140",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 299,
+    "palette": 1
+   }
+  },
+  {
+   "id": "293",
+   "species": 293,
+   "form": 0,
+   "sha1": "d4e0e5a9d3f0beada2914edfb3fd5586a1da61c2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 300,
+    "palette": 1
+   }
+  },
+  {
+   "id": "294",
+   "species": 294,
+   "form": 0,
+   "sha1": "f4c8755abbdbbb266c879992bd490d5362b99849",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 301,
+    "palette": 2
+   }
+  },
+  {
+   "id": "295",
+   "species": 295,
+   "form": 0,
+   "sha1": "a4676e7e299e0ce87c607115384aec441ab036a6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 302,
+    "palette": 2
+   }
+  },
+  {
+   "id": "296",
+   "species": 296,
+   "form": 0,
+   "sha1": "cbca8f1d728fafb088ff0a1550148b5127ad278f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 303,
+    "palette": 2
+   }
+  },
+  {
+   "id": "297",
+   "species": 297,
+   "form": 0,
+   "sha1": "aff864539a63d08824d3aef1b8486eb250a64c2b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 304,
+    "palette": 2
+   }
+  },
+  {
+   "id": "298",
+   "species": 298,
+   "form": 0,
+   "sha1": "1701acc15a468dee862a50631ebb3e95544ec84d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 305,
+    "palette": 0
+   }
+  },
+  {
+   "id": "299",
+   "species": 299,
+   "form": 0,
+   "sha1": "d99c5197b435bd7aeb510644cb71b96c4f861886",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 306,
+    "palette": 0
+   }
+  },
+  {
+   "id": "300",
+   "species": 300,
+   "form": 0,
+   "sha1": "d352d01f979db0a90aa3c187f2690fce8d5cdf7c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 307,
+    "palette": 0
+   }
+  },
+  {
+   "id": "301",
+   "species": 301,
+   "form": 0,
+   "sha1": "4673aa5cd25125618a40970d3aae896b7938cc11",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 308,
+    "palette": 2
+   }
+  },
+  {
+   "id": "302",
+   "species": 302,
+   "form": 0,
+   "sha1": "70dc4a4cf95518462361a24edb93553200df8517",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 309,
+    "palette": 2
+   }
+  },
+  {
+   "id": "303",
+   "species": 303,
+   "form": 0,
+   "sha1": "c88b24d2c20c4ef105501fbb5a53881f82b97832",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 310,
+    "palette": 2
+   }
+  },
+  {
+   "id": "304",
+   "species": 304,
+   "form": 0,
+   "sha1": "9c6f4f615715a36ce587ad0fc7945f8a1f7f5632",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 311,
+    "palette": 2
+   }
+  },
+  {
+   "id": "305",
+   "species": 305,
+   "form": 0,
+   "sha1": "9a328bfb40089fa54504c82049550a62acec1d01",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 312,
+    "palette": 2
+   }
+  },
+  {
+   "id": "306",
+   "species": 306,
+   "form": 0,
+   "sha1": "70a6d819c52996c99dc39cba6c7e26dc8de9d218",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 313,
+    "palette": 2
+   }
+  },
+  {
+   "id": "307",
+   "species": 307,
+   "form": 0,
+   "sha1": "1326f9e32104cf3a693bfa6e9245567aa172ff64",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 314,
+    "palette": 0
+   }
+  },
+  {
+   "id": "308",
+   "species": 308,
+   "form": 0,
+   "sha1": "189930f425ef058cc04fb2d5d95f7388624e02bd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 315,
+    "palette": 0
+   }
+  },
+  {
+   "id": "309",
+   "species": 309,
+   "form": 0,
+   "sha1": "94e2abb27dc111cc5f3f4015e2e470280169c01d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 316,
+    "palette": 1
+   }
+  },
+  {
+   "id": "310",
+   "species": 310,
+   "form": 0,
+   "sha1": "b81b91197d6b4b28b637ed848f301a860925f68e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 317,
+    "palette": 0
+   }
+  },
+  {
+   "id": "311",
+   "species": 311,
+   "form": 0,
+   "sha1": "e952a5020f0f5ba67cbb81809e2486ee90c0d3bf",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 318,
+    "palette": 0
+   }
+  },
+  {
+   "id": "312",
+   "species": 312,
+   "form": 0,
+   "sha1": "b1467d0afa5f63bfdba68a3fb7f71199d301d80e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 319,
+    "palette": 0
+   }
+  },
+  {
+   "id": "313",
+   "species": 313,
+   "form": 0,
+   "sha1": "d67ee0c848286323b57425a8ca9bd60a671bc2f2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 320,
+    "palette": 0
+   }
+  },
+  {
+   "id": "314",
+   "species": 314,
+   "form": 0,
+   "sha1": "30c4eeaafc68654e414d886194fb14e53d8b6dbd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 321,
+    "palette": 2
+   }
+  },
+  {
+   "id": "315",
+   "species": 315,
+   "form": 0,
+   "sha1": "9e3b28a25a75c0eb3fa2d2b0c76056f460a91b0e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 322,
+    "palette": 0
+   }
+  },
+  {
+   "id": "316",
+   "species": 316,
+   "form": 0,
+   "sha1": "8fbc40b5dccee718e0fbfc9d3e86e53b15f1cc7d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 323,
+    "palette": 1
+   }
+  },
+  {
+   "id": "317",
+   "species": 317,
+   "form": 0,
+   "sha1": "6e03252fa8e4be88f8b074b8cc3f887b92b6f480",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 324,
+    "palette": 2
+   }
+  },
+  {
+   "id": "318",
+   "species": 318,
+   "form": 0,
+   "sha1": "8475929fb8b8e107ea1fdc946f621e9b1ff48b1e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 325,
+    "palette": 0
+   }
+  },
+  {
+   "id": "319",
+   "species": 319,
+   "form": 0,
+   "sha1": "337a274e65d49e5aeec2bd72d3c47cee81b71ed0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 326,
+    "palette": 0
+   }
+  },
+  {
+   "id": "320",
+   "species": 320,
+   "form": 0,
+   "sha1": "17f366994d87fec0c9550aee0710c472817823b0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 327,
+    "palette": 2
+   }
+  },
+  {
+   "id": "321",
+   "species": 321,
+   "form": 0,
+   "sha1": "9c6ab503c95d1605cb4b38e24b0458683a6338fd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 328,
+    "palette": 0
+   }
+  },
+  {
+   "id": "322",
+   "species": 322,
+   "form": 0,
+   "sha1": "2660700a635d88394c981ec068481685b7b9b144",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 329,
+    "palette": 1
+   }
+  },
+  {
+   "id": "323",
+   "species": 323,
+   "form": 0,
+   "sha1": "1a9a236dfb0376e8a5e39544034a1d867c520de0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 330,
+    "palette": 0
+   }
+  },
+  {
+   "id": "324",
+   "species": 324,
+   "form": 0,
+   "sha1": "108ec91ab52d94155b15fc7953b9dc646d4ad0aa",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 331,
+    "palette": 0
+   }
+  },
+  {
+   "id": "325",
+   "species": 325,
+   "form": 0,
+   "sha1": "ffaa89f4af4c64e2b7ad6606dd3481a46a7070a7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 332,
+    "palette": 0
+   }
+  },
+  {
+   "id": "326",
+   "species": 326,
+   "form": 0,
+   "sha1": "dd6e2db0f1af13e91ddb4d417e8153aad995b9e8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 333,
+    "palette": 2
+   }
+  },
+  {
+   "id": "327",
+   "species": 327,
+   "form": 0,
+   "sha1": "deb53819637eb4d53b003a3dfd1402da8188836f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 334,
+    "palette": 1
+   }
+  },
+  {
+   "id": "328",
+   "species": 328,
+   "form": 0,
+   "sha1": "22f038ff14dace7230b3ac156e8e1fea22944129",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 335,
+    "palette": 0
+   }
+  },
+  {
+   "id": "329",
+   "species": 329,
+   "form": 0,
+   "sha1": "b2ab8a293debc1b703dc62d9b8a5c28a6a834656",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 336,
+    "palette": 1
+   }
+  },
+  {
+   "id": "330",
+   "species": 330,
+   "form": 0,
+   "sha1": "8f815f19e78668a6ca7c0c843380bba13611d2f1",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 337,
+    "palette": 1
+   }
+  },
+  {
+   "id": "331",
+   "species": 331,
+   "form": 0,
+   "sha1": "68964f0e2f10b3a1d599a865e376c92728fd1611",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 338,
+    "palette": 1
+   }
+  },
+  {
+   "id": "332",
+   "species": 332,
+   "form": 0,
+   "sha1": "4c24289e612e5f6806e3af35a2f8b068e6881d98",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 339,
+    "palette": 1
+   }
+  },
+  {
+   "id": "333",
+   "species": 333,
+   "form": 0,
+   "sha1": "e3c20fb8156fc9d17004bf038b15f2e54f8b7d54",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 340,
+    "palette": 0
+   }
+  },
+  {
+   "id": "334",
+   "species": 334,
+   "form": 0,
+   "sha1": "eb7c0c2d0f91775cb064e42c1247daf05eccd248",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 341,
+    "palette": 0
+   }
+  },
+  {
+   "id": "335",
+   "species": 335,
+   "form": 0,
+   "sha1": "cd9225b0c05c58d66f598f3c5a2bb17896c56cb3",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 342,
+    "palette": 0
+   }
+  },
+  {
+   "id": "336",
+   "species": 336,
+   "form": 0,
+   "sha1": "fead4ee7765a56f09e5b985513cef5212ccbc451",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 343,
+    "palette": 2
+   }
+  },
+  {
+   "id": "337",
+   "species": 337,
+   "form": 0,
+   "sha1": "9a617942f9f347456a97926ed918d067156f2e91",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 344,
+    "palette": 1
+   }
+  },
+  {
+   "id": "338",
+   "species": 338,
+   "form": 0,
+   "sha1": "c255f58eb99185ad52543e1480c0a294b29d02cc",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 345,
+    "palette": 0
+   }
+  },
+  {
+   "id": "339",
+   "species": 339,
+   "form": 0,
+   "sha1": "f9300216da81f03e9d7a0023f38eeaa07b46919c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 346,
+    "palette": 0
+   }
+  },
+  {
+   "id": "340",
+   "species": 340,
+   "form": 0,
+   "sha1": "e9fdc90811e7a1f94fab32fb5c6352cfbddfa1c4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 347,
+    "palette": 0
+   }
+  },
+  {
+   "id": "341",
+   "species": 341,
+   "form": 0,
+   "sha1": "d2c508208ff621c40d7da42c929bed8f18995e6d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 348,
+    "palette": 0
+   }
+  },
+  {
+   "id": "342",
+   "species": 342,
+   "form": 0,
+   "sha1": "2d2286c28e9be5abab695cd7fc5d26366c9e7fe9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 349,
+    "palette": 0
+   }
+  },
+  {
+   "id": "343",
+   "species": 343,
+   "form": 0,
+   "sha1": "d67c3a170a79e32ef69acb4eac1a8a52dd99a904",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 350,
+    "palette": 1
+   }
+  },
+  {
+   "id": "344",
+   "species": 344,
+   "form": 0,
+   "sha1": "f7cb48b80fc6996202895e765ad3d10ef092282f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 351,
+    "palette": 0
+   }
+  },
+  {
+   "id": "345",
+   "species": 345,
+   "form": 0,
+   "sha1": "f17ba57e052a871249d450af3bdb99cee63cc130",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 352,
+    "palette": 0
+   }
+  },
+  {
+   "id": "346",
+   "species": 346,
+   "form": 0,
+   "sha1": "242cf74fb746b36c5680c2dda0e2f51482d68cb9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 353,
+    "palette": 1
+   }
+  },
+  {
+   "id": "347",
+   "species": 347,
+   "form": 0,
+   "sha1": "a7e8b4a853474047f6404d330adc843d9d683dea",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 354,
+    "palette": 0
+   }
+  },
+  {
+   "id": "348",
+   "species": 348,
+   "form": 0,
+   "sha1": "d756986d971d5f39637ca13f25e4371bf1f2e7bc",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 355,
+    "palette": 0
+   }
+  },
+  {
+   "id": "349",
+   "species": 349,
+   "form": 0,
+   "sha1": "1504480b43030106a3bf56d3bd0d5e230c74c6df",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 356,
+    "palette": 2
+   }
+  },
+  {
+   "id": "350",
+   "species": 350,
+   "form": 0,
+   "sha1": "7a9ecf04ff13352a6fcb62d99d255c889012ced3",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 357,
+    "palette": 2
+   }
+  },
+  {
+   "id": "351",
+   "species": 351,
+   "form": 0,
+   "sha1": "e286351f70424c5d8cc9af1812185385e8c4feea",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 358,
+    "palette": 0
+   }
+  },
+  {
+   "id": "352",
+   "species": 352,
+   "form": 0,
+   "sha1": "292f4cfd9be488e9fbaeb052c27a9e51625c882c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 359,
+    "palette": 1
+   }
+  },
+  {
+   "id": "353",
+   "species": 353,
+   "form": 0,
+   "sha1": "74302121b26e1bb297b1f0b4b16f17fe6205e40e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 360,
+    "palette": 0
+   }
+  },
+  {
+   "id": "354",
+   "species": 354,
+   "form": 0,
+   "sha1": "d00d175d3c88ad403c2d1003b3c7c8045647c5d8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 361,
+    "palette": 0
+   }
+  },
+  {
+   "id": "355",
+   "species": 355,
+   "form": 0,
+   "sha1": "d966447eefb7bb0a1fa118bb5fa3119d570b2054",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 362,
+    "palette": 0
+   }
+  },
+  {
+   "id": "356",
+   "species": 356,
+   "form": 0,
+   "sha1": "3c22f10906f6904467db0da0b326ed0639c0fdcd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 363,
+    "palette": 1
+   }
+  },
+  {
+   "id": "357",
+   "species": 357,
+   "form": 0,
+   "sha1": "8b20bcb52730b8d5e5be875f2fc11eff018949b5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 364,
+    "palette": 1
+   }
+  },
+  {
+   "id": "358",
+   "species": 358,
+   "form": 0,
+   "sha1": "3198e28c7a68814395937e261ac28290644c6cdd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 365,
+    "palette": 0
+   }
+  },
+  {
+   "id": "359",
+   "species": 359,
+   "form": 0,
+   "sha1": "81fbdf89b9f2d068b32293bbe45bf572ab9dd945",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 366,
+    "palette": 0
+   }
+  },
+  {
+   "id": "360",
+   "species": 360,
+   "form": 0,
+   "sha1": "65dd508855308ec1a313ba22e42b2841bd142d61",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 367,
+    "palette": 0
+   }
+  },
+  {
+   "id": "361",
+   "species": 361,
+   "form": 0,
+   "sha1": "e24a7cdfc608469ed921869aab4d1283f01fc77d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 368,
+    "palette": 2
+   }
+  },
+  {
+   "id": "362",
+   "species": 362,
+   "form": 0,
+   "sha1": "a7a3f441f12e59b4e9372690b74cb0d62cfe1dfd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 369,
+    "palette": 0
+   }
+  },
+  {
+   "id": "363",
+   "species": 363,
+   "form": 0,
+   "sha1": "fbe0861947fc042b05e654328b0824299b3d7a16",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 370,
+    "palette": 0
+   }
+  },
+  {
+   "id": "364",
+   "species": 364,
+   "form": 0,
+   "sha1": "3c31ac27b88e094da37893355737e2c2cb53186d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 371,
+    "palette": 0
+   }
+  },
+  {
+   "id": "365",
+   "species": 365,
+   "form": 0,
+   "sha1": "8bea2b71f227aa1ffc025c0bf48eae255a63a636",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 372,
+    "palette": 0
+   }
+  },
+  {
+   "id": "366",
+   "species": 366,
+   "form": 0,
+   "sha1": "fb4836bde75c9bf73a39ccf0d7186ba91192e232",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 373,
+    "palette": 0
+   }
+  },
+  {
+   "id": "367",
+   "species": 367,
+   "form": 0,
+   "sha1": "dbacc1e42ff18fa3fb2cfaf59ecde04a6dcdc0ff",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 374,
+    "palette": 0
+   }
+  },
+  {
+   "id": "368",
+   "species": 368,
+   "form": 0,
+   "sha1": "4852baf93f9733049782d59ee424ae5680bee8ed",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 375,
+    "palette": 0
+   }
+  },
+  {
+   "id": "369",
+   "species": 369,
+   "form": 0,
+   "sha1": "f22e7f84a755c72ee9d17ac5124f9426ec45b0f3",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 376,
+    "palette": 1
+   }
+  },
+  {
+   "id": "370",
+   "species": 370,
+   "form": 0,
+   "sha1": "b968c1cad68ac05239feea7e522a97504e214c14",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 377,
+    "palette": 0
+   }
+  },
+  {
+   "id": "371",
+   "species": 371,
+   "form": 0,
+   "sha1": "f30f31035ec7abd0241bc0d4e6e6e4aa6109f7cf",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 378,
+    "palette": 0
+   }
+  },
+  {
+   "id": "372",
+   "species": 372,
+   "form": 0,
+   "sha1": "9175c32f9fc4f426d957d31064c18060ab9c9b8a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 379,
+    "palette": 2
+   }
+  },
+  {
+   "id": "373",
+   "species": 373,
+   "form": 0,
+   "sha1": "625eb5699669c90d8966c64c5167df8d5ad3df20",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 380,
+    "palette": 0
+   }
+  },
+  {
+   "id": "374",
+   "species": 374,
+   "form": 0,
+   "sha1": "171bf10124c2e6b574707f41f69428ca8ed6af4f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 381,
+    "palette": 0
+   }
+  },
+  {
+   "id": "375",
+   "species": 375,
+   "form": 0,
+   "sha1": "125df035ff6f5fe964520a00fb1072b4f042028c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 382,
+    "palette": 0
+   }
+  },
+  {
+   "id": "376",
+   "species": 376,
+   "form": 0,
+   "sha1": "4adcba90c4b4fb867b65bc44ef87e3cb6471a760",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 383,
+    "palette": 0
+   }
+  },
+  {
+   "id": "377",
+   "species": 377,
+   "form": 0,
+   "sha1": "0b7fbc8b8796fea3201c83fe832ee5df2678d5a2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 384,
+    "palette": 2
+   }
+  },
+  {
+   "id": "378",
+   "species": 378,
+   "form": 0,
+   "sha1": "3bd511d57e9be1a0abcc6e5a24ac844a817a0f2c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 385,
+    "palette": 0
+   }
+  },
+  {
+   "id": "379",
+   "species": 379,
+   "form": 0,
+   "sha1": "05ea29fdf943e87f4077913838f2d9218841ff02",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 386,
+    "palette": 0
+   }
+  },
+  {
+   "id": "380",
+   "species": 380,
+   "form": 0,
+   "sha1": "cebc53b436e901cf6fead9d15a781071a511cc20",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 387,
+    "palette": 0
+   }
+  },
+  {
+   "id": "381",
+   "species": 381,
+   "form": 0,
+   "sha1": "90a2f810411baabe6c840dc17a30321e0cb4da88",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 388,
+    "palette": 0
+   }
+  },
+  {
+   "id": "382",
+   "species": 382,
+   "form": 0,
+   "sha1": "6f71db4acb82e32932ce0e96782c7dd592fa05b8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 389,
+    "palette": 2
+   }
+  },
+  {
+   "id": "383",
+   "species": 383,
+   "form": 0,
+   "sha1": "e6f6e2de6e696e2c1b2a2d0ce315d9a7a0f3de50",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 390,
+    "palette": 0
+   }
+  },
+  {
+   "id": "384",
+   "species": 384,
+   "form": 0,
+   "sha1": "e804acc2154a1a88ee7c2cb379774d1864094942",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 391,
+    "palette": 1
+   }
+  },
+  {
+   "id": "385",
+   "species": 385,
+   "form": 0,
+   "sha1": "92f3089acc06b4dcd8e1d4e8099b00612443238a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 392,
+    "palette": 0
+   }
+  },
+  {
+   "id": "386",
+   "species": 386,
+   "form": 0,
+   "sha1": "5f32a125088aca623f03207e7d4fc8b2c93f2c6f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 393,
+    "palette": 0
+   }
+  },
+  {
+   "id": "387",
+   "species": 387,
+   "form": 0,
+   "sha1": "ef31c2c17ec6a5c81e4c8f6659cd7e5262486a49",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 394,
+    "palette": 1
+   }
+  },
+  {
+   "id": "388",
+   "species": 388,
+   "form": 0,
+   "sha1": "4a6486313c03c021ab8a5a3ce933d417e9c676db",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 395,
+    "palette": 1
+   }
+  },
+  {
+   "id": "389",
+   "species": 389,
+   "form": 0,
+   "sha1": "0ec9b44185196321ac3dccd4a2d9183240e2be70",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 396,
+    "palette": 1
+   }
+  },
+  {
+   "id": "390",
+   "species": 390,
+   "form": 0,
+   "sha1": "6d9f68ecd6ff1473903415cb91e63efab5262151",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 397,
+    "palette": 1
+   }
+  },
+  {
+   "id": "391",
+   "species": 391,
+   "form": 0,
+   "sha1": "c5d9eb5fadc5a5e9ddbc6aa38e0acf52d12bf7e3",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 398,
+    "palette": 0
+   }
+  },
+  {
+   "id": "392",
+   "species": 392,
+   "form": 0,
+   "sha1": "85a8b77c2fd8c8a89c8372cae0d17d3000555978",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 399,
+    "palette": 2
+   }
+  },
+  {
+   "id": "393",
+   "species": 393,
+   "form": 0,
+   "sha1": "55a5e1d9889b544007caf850df1c689568b97b05",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 400,
+    "palette": 0
+   }
+  },
+  {
+   "id": "394",
+   "species": 394,
+   "form": 0,
+   "sha1": "5ded6b3c4cff8998587096e958e355f07cf58da9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 401,
+    "palette": 0
+   }
+  },
+  {
+   "id": "395",
+   "species": 395,
+   "form": 0,
+   "sha1": "ae6872ea2e2ba23a40f37d6e6f7c4d7dab97aa4b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 402,
+    "palette": 0
+   }
+  },
+  {
+   "id": "396",
+   "species": 396,
+   "form": 0,
+   "sha1": "e9c6a03a23f462fd81e141d274d4465c772709a8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 403,
+    "palette": 0
+   }
+  },
+  {
+   "id": "397",
+   "species": 397,
+   "form": 0,
+   "sha1": "f265775c5968d661a719beedbbdd85de5aea0d9d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 404,
+    "palette": 0
+   }
+  },
+  {
+   "id": "398",
+   "species": 398,
+   "form": 0,
+   "sha1": "1347ea49b8bb268146e4e8c96fae25f50c2b8189",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 405,
+    "palette": 0
+   }
+  },
+  {
+   "id": "399",
+   "species": 399,
+   "form": 0,
+   "sha1": "142dedd57937d44e560d8b6b5cf2752191da1ad2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 406,
+    "palette": 2
+   }
+  },
+  {
+   "id": "400",
+   "species": 400,
+   "form": 0,
+   "sha1": "ddce4f5509360a1e8cb1bf75989c2e22a3b49eb3",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 407,
+    "palette": 2
+   }
+  },
+  {
+   "id": "401",
+   "species": 401,
+   "form": 0,
+   "sha1": "2b844812bbc066bc479c9b2a131c30f47cc6c93b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 408,
+    "palette": 1
+   }
+  },
+  {
+   "id": "402",
+   "species": 402,
+   "form": 0,
+   "sha1": "eef25fddb727dcc2a9906dd07aa17270d9bea418",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 409,
+    "palette": 1
+   }
+  },
+  {
+   "id": "403",
+   "species": 403,
+   "form": 0,
+   "sha1": "afbf137802dd76b4cb07052d84142ea4823ec4bb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 410,
+    "palette": 0
+   }
+  },
+  {
+   "id": "404",
+   "species": 404,
+   "form": 0,
+   "sha1": "4a49f892d120971adf699a0c24e99b03e5109e3e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 411,
+    "palette": 0
+   }
+  },
+  {
+   "id": "405",
+   "species": 405,
+   "form": 0,
+   "sha1": "f9cf02e6a8ec0cd8e13bed3c2d3f1fa6f4e95a1d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 412,
+    "palette": 0
+   }
+  },
+  {
+   "id": "406",
+   "species": 406,
+   "form": 0,
+   "sha1": "2b394fbae96f4d544574dbbbe4e2bc96d45c6c6c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 413,
+    "palette": 1
+   }
+  },
+  {
+   "id": "407",
+   "species": 407,
+   "form": 0,
+   "sha1": "82e8d9e03f725a51b88675a729141d99f70d613f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 414,
+    "palette": 0
+   }
+  },
+  {
+   "id": "408",
+   "species": 408,
+   "form": 0,
+   "sha1": "6133caf4ec0295fa6e5537d6c720fae27ff6f4bb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 415,
+    "palette": 0
+   }
+  },
+  {
+   "id": "409",
+   "species": 409,
+   "form": 0,
+   "sha1": "2c74c7e9c4332e1193f73154eac4ce4c4d490735",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 416,
+    "palette": 0
+   }
+  },
+  {
+   "id": "410",
+   "species": 410,
+   "form": 0,
+   "sha1": "fb1934010f373e4ff35a5f43852ab21eb0178e48",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 417,
+    "palette": 1
+   }
+  },
+  {
+   "id": "411",
+   "species": 411,
+   "form": 0,
+   "sha1": "48c91e4ca6f2a2c5bfd7b1645578ebc3785f2977",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 418,
+    "palette": 1
+   }
+  },
+  {
+   "id": "412",
+   "species": 412,
+   "form": 0,
+   "sha1": "72759e3520a4cf7c128d2970d1c2afe910b7e932",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 419,
+    "palette": 1
+   }
+  },
+  {
+   "id": "413",
+   "species": 413,
+   "form": 0,
+   "sha1": "144bf9511c0b95f524f5c237d27811e5072842d4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 420,
+    "palette": 1
+   }
+  },
+  {
+   "id": "414",
+   "species": 414,
+   "form": 0,
+   "sha1": "2b9e7b6a9de30073a8ab0444052226bf0e762ca7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 421,
+    "palette": 0
+   }
+  },
+  {
+   "id": "415",
+   "species": 415,
+   "form": 0,
+   "sha1": "b980ff891856615eaa98e3f1ee4d29297f852ed6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 422,
+    "palette": 0
+   }
+  },
+  {
+   "id": "416",
+   "species": 416,
+   "form": 0,
+   "sha1": "7f249f83c11f06cde6125081cfced2c043e8d530",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 423,
+    "palette": 0
+   }
+  },
+  {
+   "id": "417",
+   "species": 417,
+   "form": 0,
+   "sha1": "044d4a84828b109cda13daabcd0f0e26e1ed98c4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 424,
+    "palette": 0
+   }
+  },
+  {
+   "id": "418",
+   "species": 418,
+   "form": 0,
+   "sha1": "3fa4f46d1ea737025f28bbb4af65489c5c42b29d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 425,
+    "palette": 0
+   }
+  },
+  {
+   "id": "419",
+   "species": 419,
+   "form": 0,
+   "sha1": "ad3392bb3e490ab6f0deb4377d1c3ffe4d7b13ff",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 426,
+    "palette": 0
+   }
+  },
+  {
+   "id": "420",
+   "species": 420,
+   "form": 0,
+   "sha1": "4f5b1a29b59966ece7d7c34d60ed30a1ac654480",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 427,
+    "palette": 1
+   }
+  },
+  {
+   "id": "421",
+   "species": 421,
+   "form": 0,
+   "sha1": "327fc840787c259e68bca5b6784858022bdaf1fc",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 428,
+    "palette": 0
+   }
+  },
+  {
+   "id": "422",
+   "species": 422,
+   "form": 0,
+   "sha1": "980eed2780960ece071ed2e5b0d0250757b8308b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 429,
+    "palette": 0
+   }
+  },
+  {
+   "id": "423",
+   "species": 423,
+   "form": 0,
+   "sha1": "b4dc35e173b59028d2438d15254f26fb8fed3dc5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 430,
+    "palette": 0
+   }
+  },
+  {
+   "id": "424",
+   "species": 424,
+   "form": 0,
+   "sha1": "bb505f464d157feeaf772dc13ca4da64edefc733",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 431,
+    "palette": 2
+   }
+  },
+  {
+   "id": "425",
+   "species": 425,
+   "form": 0,
+   "sha1": "1e3d477ad01c0ef6229bdb6f2945b08dba02ed70",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 432,
+    "palette": 2
+   }
+  },
+  {
+   "id": "426",
+   "species": 426,
+   "form": 0,
+   "sha1": "f67b207f24be99b232993e59cbda84d6ce55c7fd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 433,
+    "palette": 2
+   }
+  },
+  {
+   "id": "427",
+   "species": 427,
+   "form": 0,
+   "sha1": "4d2399bcb867bd921be448ef402f1b919ef2084b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 434,
+    "palette": 2
+   }
+  },
+  {
+   "id": "428",
+   "species": 428,
+   "form": 0,
+   "sha1": "7b0c09b4a372545dfd4d14296d9c9a40ad35f07c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 435,
+    "palette": 2
+   }
+  },
+  {
+   "id": "429",
+   "species": 429,
+   "form": 0,
+   "sha1": "f38bc866b99765f538e18a539b221e4aa963a084",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 436,
+    "palette": 2
+   }
+  },
+  {
+   "id": "430",
+   "species": 430,
+   "form": 0,
+   "sha1": "8eb5bb17307abb0a55dcd8b13319369dc2e4acde",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 437,
+    "palette": 0
+   }
+  },
+  {
+   "id": "431",
+   "species": 431,
+   "form": 0,
+   "sha1": "b60c8119d7f3cb9e1ec09690ffbd4753d62ba6f2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 438,
+    "palette": 0
+   }
+  },
+  {
+   "id": "432",
+   "species": 432,
+   "form": 0,
+   "sha1": "4c8d4cdf7e1afa99d91901103e21280b1c268174",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 439,
+    "palette": 2
+   }
+  },
+  {
+   "id": "433",
+   "species": 433,
+   "form": 0,
+   "sha1": "552e7cce7153aa2f941afc13e5c97b5eaf68807d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 440,
+    "palette": 0
+   }
+  },
+  {
+   "id": "434",
+   "species": 434,
+   "form": 0,
+   "sha1": "7c13d894a5b2d0191c900fbb11ef5889c7760d89",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 441,
+    "palette": 2
+   }
+  },
+  {
+   "id": "435",
+   "species": 435,
+   "form": 0,
+   "sha1": "2b4be267ca2999b5d50747bd2913557d6565cb2a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 442,
+    "palette": 2
+   }
+  },
+  {
+   "id": "436",
+   "species": 436,
+   "form": 0,
+   "sha1": "d45982cad693ace90185ba57f341879954cef163",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 443,
+    "palette": 0
+   }
+  },
+  {
+   "id": "437",
+   "species": 437,
+   "form": 0,
+   "sha1": "86543069bba12a41016f8f1bbcebe7aca110aa2b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 444,
+    "palette": 0
+   }
+  },
+  {
+   "id": "438",
+   "species": 438,
+   "form": 0,
+   "sha1": "23cec4adabf43e5442f999981d9819d7f4f2afdd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 445,
+    "palette": 1
+   }
+  },
+  {
+   "id": "439",
+   "species": 439,
+   "form": 0,
+   "sha1": "6a3c4d520322ada6d9cd219fa59cb3d36bc754b8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 446,
+    "palette": 0
+   }
+  },
+  {
+   "id": "440",
+   "species": 440,
+   "form": 0,
+   "sha1": "a79e14b44f002ff676faa5f491905715b71aaa5c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 447,
+    "palette": 0
+   }
+  },
+  {
+   "id": "441",
+   "species": 441,
+   "form": 0,
+   "sha1": "b335d4ac47d020d3734a36c7df8d0fbeb5deecda",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 448,
+    "palette": 0
+   }
+  },
+  {
+   "id": "442",
+   "species": 442,
+   "form": 0,
+   "sha1": "00d3d16c44bc3f634041dc41876a8838173f83dc",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 449,
+    "palette": 1
+   }
+  },
+  {
+   "id": "443",
+   "species": 443,
+   "form": 0,
+   "sha1": "b6d0ece2b4def79e8cd3168c5069de558cd156d7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 450,
+    "palette": 0
+   }
+  },
+  {
+   "id": "444",
+   "species": 444,
+   "form": 0,
+   "sha1": "1e39a54e610ee0549be1e4e71e2230f5ea683c0f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 451,
+    "palette": 0
+   }
+  },
+  {
+   "id": "445",
+   "species": 445,
+   "form": 0,
+   "sha1": "6ee5b854943c1cd40b3308df5568df0a368a37ec",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 452,
+    "palette": 0
+   }
+  },
+  {
+   "id": "446",
+   "species": 446,
+   "form": 0,
+   "sha1": "4cd4be24fc8d5516b3f8918ddd46f917b26f0c9c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 453,
+    "palette": 2
+   }
+  },
+  {
+   "id": "447",
+   "species": 447,
+   "form": 0,
+   "sha1": "98b5c1d42df03d209177d8c830ddfa130842e5b2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 454,
+    "palette": 0
+   }
+  },
+  {
+   "id": "448",
+   "species": 448,
+   "form": 0,
+   "sha1": "b9790a711a3e4c57865838e6a9ffe04d2bb17eb7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 455,
+    "palette": 0
+   }
+  },
+  {
+   "id": "449",
+   "species": 449,
+   "form": 0,
+   "sha1": "3dbd4b0b5b1cf986cbdd6c0fb15d3d790ab4d470",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 456,
+    "palette": 1
+   }
+  },
+  {
+   "id": "450",
+   "species": 450,
+   "form": 0,
+   "sha1": "962717bfb71a2f784f5bc056f899ee20b4cd4ce4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 457,
+    "palette": 1
+   }
+  },
+  {
+   "id": "451",
+   "species": 451,
+   "form": 0,
+   "sha1": "c9c82b227391d3d09827fa41e3ac0014aee6dfe5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 458,
+    "palette": 0
+   }
+  },
+  {
+   "id": "452",
+   "species": 452,
+   "form": 0,
+   "sha1": "2f05e7c5438b2df4883018d535c614a1bc3f3211",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 459,
+    "palette": 2
+   }
+  },
+  {
+   "id": "453",
+   "species": 453,
+   "form": 0,
+   "sha1": "8be74e9082e0efd8c8a3920f21224e84a4a2f4f9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 460,
+    "palette": 0
+   }
+  },
+  {
+   "id": "454",
+   "species": 454,
+   "form": 0,
+   "sha1": "a69473e71f19cd274bb2c1574a4ad96a7e7449ff",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 461,
+    "palette": 0
+   }
+  },
+  {
+   "id": "455",
+   "species": 455,
+   "form": 0,
+   "sha1": "c711067610ffb48d4e10c6860a43d7a96b9ae3db",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 462,
+    "palette": 1
+   }
+  },
+  {
+   "id": "456",
+   "species": 456,
+   "form": 0,
+   "sha1": "9bc9ae7b91d1775467385b725957f8ac78a9fef9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 463,
+    "palette": 0
+   }
+  },
+  {
+   "id": "457",
+   "species": 457,
+   "form": 0,
+   "sha1": "cb9a448bce3c6edd490d3378ea7849b415dfa11e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 464,
+    "palette": 0
+   }
+  },
+  {
+   "id": "458",
+   "species": 458,
+   "form": 0,
+   "sha1": "4039bf7f7838f7e53172a24b221351e4fa2a4e75",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 465,
+    "palette": 0
+   }
+  },
+  {
+   "id": "459",
+   "species": 459,
+   "form": 0,
+   "sha1": "3bb96866204d433ab5e70c9027b97f8956ad5f47",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 466,
+    "palette": 1
+   }
+  },
+  {
+   "id": "460",
+   "species": 460,
+   "form": 0,
+   "sha1": "50abe4d51d769ba346bd13224f2794833efcd452",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 467,
+    "palette": 1
+   }
+  },
+  {
+   "id": "461",
+   "species": 461,
+   "form": 0,
+   "sha1": "b9be6bcfb38f4a3a9a397ec3c81a2af7de585f7f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 468,
+    "palette": 0
+   }
+  },
+  {
+   "id": "462",
+   "species": 462,
+   "form": 0,
+   "sha1": "c5f37acfc306287f71487c0d6577e1ac0b7ece9b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 469,
+    "palette": 0
+   }
+  },
+  {
+   "id": "463",
+   "species": 463,
+   "form": 0,
+   "sha1": "6c908959a69f8e4712ea469dcce998f12d97916c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 470,
+    "palette": 1
+   }
+  },
+  {
+   "id": "464",
+   "species": 464,
+   "form": 0,
+   "sha1": "f554459a607d9fa77d91bd0ce49e989b7522829f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 471,
+    "palette": 0
+   }
+  },
+  {
+   "id": "465",
+   "species": 465,
+   "form": 0,
+   "sha1": "9bee983c9a99bd6f05e04cdbe2975ab31fb0fa7c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 472,
+    "palette": 0
+   }
+  },
+  {
+   "id": "466",
+   "species": 466,
+   "form": 0,
+   "sha1": "33c30679a3ae4121d5d89eaa330a1dc6f4bde2be",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 473,
+    "palette": 1
+   }
+  },
+  {
+   "id": "467",
+   "species": 467,
+   "form": 0,
+   "sha1": "c821e7edb674e8523d6a288247f5fe60423ea505",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 474,
+    "palette": 0
+   }
+  },
+  {
+   "id": "468",
+   "species": 468,
+   "form": 0,
+   "sha1": "7465f1f6261aa6a34b07847d641b764f99224c94",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 475,
+    "palette": 0
+   }
+  },
+  {
+   "id": "469",
+   "species": 469,
+   "form": 0,
+   "sha1": "d2c19348d5ef9cb59a25a6e30398ef4e87a3dd8a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 476,
+    "palette": 1
+   }
+  },
+  {
+   "id": "470",
+   "species": 470,
+   "form": 0,
+   "sha1": "aa332177cf56ee1b3d8611698b5ce4fae3e1ab24",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 477,
+    "palette": 1
+   }
+  },
+  {
+   "id": "471",
+   "species": 471,
+   "form": 0,
+   "sha1": "e622a04a7938b5e8b011ef9d0a24f6789d38b04a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 478,
+    "palette": 0
+   }
+  },
+  {
+   "id": "472",
+   "species": 472,
+   "form": 0,
+   "sha1": "d175488e4d1fd958d82027514a2e43d07f985ae7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 479,
+    "palette": 0
+   }
+  },
+  {
+   "id": "473",
+   "species": 473,
+   "form": 0,
+   "sha1": "5640eee1fcda5942a14e055b50e863707a39e8b9",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 480,
+    "palette": 2
+   }
+  },
+  {
+   "id": "474",
+   "species": 474,
+   "form": 0,
+   "sha1": "83c86e2f69ec22768cfc05fa7de6edacade1a47d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 481,
+    "palette": 0
+   }
+  },
+  {
+   "id": "475",
+   "species": 475,
+   "form": 0,
+   "sha1": "24e43fabd0c4be6a4f093b7597a150bc7fb93176",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 482,
+    "palette": 1
+   }
+  },
+  {
+   "id": "476",
+   "species": 476,
+   "form": 0,
+   "sha1": "80c7e835535361c0e8dc22d701c7b217bb8c190e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 483,
+    "palette": 0
+   }
+  },
+  {
+   "id": "477",
+   "species": 477,
+   "form": 0,
+   "sha1": "59885e07978f2332aae41861de1496768d0c4ce8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 484,
+    "palette": 2
+   }
+  },
+  {
+   "id": "478",
+   "species": 478,
+   "form": 0,
+   "sha1": "b4a10a0268d6ed50e68e88e2ce2e25beb2fe9a7a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 485,
+    "palette": 2
+   }
+  },
+  {
+   "id": "479",
+   "species": 479,
+   "form": 0,
+   "sha1": "82dfdacb3852e17794655cd3ba819a1cc3097f3f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 486,
+    "palette": 0
+   }
+  },
+  {
+   "id": "480",
+   "species": 480,
+   "form": 0,
+   "sha1": "e8ed5913bc8125e7de757329ab4cefed52ad9b3d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 487,
+    "palette": 0
+   }
+  },
+  {
+   "id": "481",
+   "species": 481,
+   "form": 0,
+   "sha1": "650dced4f1f05dbf07b0d86682539070bb56aaca",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 488,
+    "palette": 0
+   }
+  },
+  {
+   "id": "482",
+   "species": 482,
+   "form": 0,
+   "sha1": "1d35572439f63b56871dd8c50c4670efe5f22fce",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 489,
+    "palette": 0
+   }
+  },
+  {
+   "id": "483",
+   "species": 483,
+   "form": 0,
+   "sha1": "3ede6344ad2041125eb896638d11d16fd6439a4b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 490,
+    "palette": 0
+   }
+  },
+  {
+   "id": "484",
+   "species": 484,
+   "form": 0,
+   "sha1": "29618c5b3d44b29e41a5a028477e4d2a099acb27",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 491,
+    "palette": 2
+   }
+  },
+  {
+   "id": "485",
+   "species": 485,
+   "form": 0,
+   "sha1": "9a7a87d9e07499ec8cfc6fb20852e0002893c751",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 492,
+    "palette": 0
+   }
+  },
+  {
+   "id": "486",
+   "species": 486,
+   "form": 0,
+   "sha1": "bd158fb8d9b3ba899efdcc412d4e722bfbfe6211",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 493,
+    "palette": 0
+   }
+  },
+  {
+   "id": "487",
+   "species": 487,
+   "form": 0,
+   "sha1": "de7eb03dd046bfc5eb0f53aa4da2507d5e29b7de",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 494,
+    "palette": 0
+   }
+  },
+  {
+   "id": "488",
+   "species": 488,
+   "form": 0,
+   "sha1": "82723911aa16110ded6cae78c9b325442766b13d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 495,
+    "palette": 0
+   }
+  },
+  {
+   "id": "489",
+   "species": 489,
+   "form": 0,
+   "sha1": "d996bfdaba24b3b125f471c737dc548b6836b338",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 496,
+    "palette": 0
+   }
+  },
+  {
+   "id": "490",
+   "species": 490,
+   "form": 0,
+   "sha1": "e4da4b60054df3b970618e39a921c6466a874c86",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 497,
+    "palette": 0
+   }
+  },
+  {
+   "id": "491",
+   "species": 491,
+   "form": 0,
+   "sha1": "acb0faffb7cdae5795df88b959e7025617005f90",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 498,
+    "palette": 0
+   }
+  },
+  {
+   "id": "492",
+   "species": 492,
+   "form": 0,
+   "sha1": "7584d93d25205fe1a28967ea62f084e6d213be15",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 499,
+    "palette": 1
+   }
+  },
+  {
+   "id": "493",
+   "species": 493,
+   "form": 0,
+   "sha1": "160d360685948b974a53ebc17efddce5a6a000c0",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 500,
+    "palette": 1
+   }
+  },
+  {
+   "id": "egg",
+   "species": 0,
+   "form": "egg",
+   "sha1": "bbe436517c3cf060fcb5ca60ada2e278e2a54e2e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 501,
+    "palette": 1
+   }
+  },
+  {
+   "id": "490-egg",
+   "species": 490,
+   "form": "egg",
+   "sha1": "044fa49c963a5726e498f3118d48768241fbdf3a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 502,
+    "palette": 2
+   }
+  },
+  {
+   "id": "386-attack",
+   "species": 386,
+   "form": "attack",
+   "sha1": "7997be18a3ef684a7579ee294b9c68204951d0ac",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 503,
+    "palette": 0
+   }
+  },
+  {
+   "id": "386-defense",
+   "species": 386,
+   "form": "defense",
+   "sha1": "3f513f0b22ffdcab36d3b5e95c6c37ac72b5d4b7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 504,
+    "palette": 0
+   }
+  },
+  {
+   "id": "386-speed",
+   "species": 386,
+   "form": "speed",
+   "sha1": "c352a45a6505ec0555ed3f441ce962161d5c35a6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 505,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-a",
+   "species": 201,
+   "form": "a",
+   "sha1": "4694a49e27a7ffd1b33a43c7bd0a71531dafcc66",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 506,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-b",
+   "species": 201,
+   "form": "b",
+   "sha1": "cbf99b5a433f4595399740ff34419c65a4654613",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 507,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-c",
+   "species": 201,
+   "form": "c",
+   "sha1": "84e7942ee5bd18ae2f86d8eebd7c5e514a6bf07e",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 508,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-d",
+   "species": 201,
+   "form": "d",
+   "sha1": "9435bd7f99ba6b19b947fe352b7d8664f6278736",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 509,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-e",
+   "species": 201,
+   "form": "e",
+   "sha1": "fb85301ab73340865022595c10150bc15bc418d5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 510,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-f",
+   "species": 201,
+   "form": "f",
+   "sha1": "88821124d72caca59a674be2b4dbe2dd0d39064f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 511,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-g",
+   "species": 201,
+   "form": "g",
+   "sha1": "865073926b8359015975542b6bb8b4dced40245c",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 512,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-h",
+   "species": 201,
+   "form": "h",
+   "sha1": "449d868cc4b53e161aaa80d582c238d763e7ece3",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 513,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-i",
+   "species": 201,
+   "form": "i",
+   "sha1": "696da6d1ebb20a647ff2e776689a27f40e61297d",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 514,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-j",
+   "species": 201,
+   "form": "j",
+   "sha1": "40abbc05215348ead2cd9e97fac8276c058906bb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 515,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-k",
+   "species": 201,
+   "form": "k",
+   "sha1": "f1dbe2df245055218d4fbfdb1074c96a3fa33b4a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 516,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-l",
+   "species": 201,
+   "form": "l",
+   "sha1": "06995a2fd242faf92d28c56548558f79039da6fb",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 517,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-m",
+   "species": 201,
+   "form": "m",
+   "sha1": "a42c1f278592064651df6113e95090c113c594a2",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 518,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-n",
+   "species": 201,
+   "form": "n",
+   "sha1": "53eebbe9b5778e1d537bafd51226c6b36b038ff7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 519,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-o",
+   "species": 201,
+   "form": "o",
+   "sha1": "614ea3f185f6a0f6ac422a95538d5a120bd85518",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 520,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-p",
+   "species": 201,
+   "form": "p",
+   "sha1": "ddf9f6b6f954b578182ea1029de8b3926c80549a",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 521,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-q",
+   "species": 201,
+   "form": "q",
+   "sha1": "8f3942b50f3d29805b474730e5708ba7f99976d8",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 522,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-r",
+   "species": 201,
+   "form": "r",
+   "sha1": "786fb0672bcc385436c8528bc5244a1eb186612b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 523,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-s",
+   "species": 201,
+   "form": "s",
+   "sha1": "26ce81bcb8d8579842f144d2fc936fab02122db4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 524,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-t",
+   "species": 201,
+   "form": "t",
+   "sha1": "3e062ab7605fafd71179f3e56d3aa74d33d32545",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 525,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-u",
+   "species": 201,
+   "form": "u",
+   "sha1": "02b0acca78142cf31cc0db4ffff892dfe8d38068",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 526,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-v",
+   "species": 201,
+   "form": "v",
+   "sha1": "62eaf70360ada835297a3a030654f2def473147b",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 527,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-w",
+   "species": 201,
+   "form": "w",
+   "sha1": "fecd993335a5aa3cb59c16e3ca5d5085ba8ca809",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 528,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-x",
+   "species": 201,
+   "form": "x",
+   "sha1": "ae478df48aba11ec769717261a56567648339747",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 529,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-y",
+   "species": 201,
+   "form": "y",
+   "sha1": "31f2a5291104b889128f2d302a2b6202e56cf865",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 530,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-z",
+   "species": 201,
+   "form": "z",
+   "sha1": "3d88de132c486a6e6f943fae76024a6d47f69f10",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 531,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-excl",
+   "species": 201,
+   "form": "excl",
+   "sha1": "f1749898e80b66d84e9892c1fd03921a78b43e55",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 532,
+    "palette": 0
+   }
+  },
+  {
+   "id": "201-ques",
+   "species": 201,
+   "form": "ques",
+   "sha1": "881682690d9cc9aa27000d53ee411fe794d5ddd6",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 533,
+    "palette": 0
+   }
+  },
+  {
+   "id": "412-sandy",
+   "species": 412,
+   "form": "sandy",
+   "sha1": "01774759bc250c4dd6e5e1db11df4ff2823a8fcd",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 534,
+    "palette": 1
+   }
+  },
+  {
+   "id": "412-trash",
+   "species": 412,
+   "form": "trash",
+   "sha1": "928bc612b3b6cdbeb2d9363ce03f9290f3100176",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 535,
+    "palette": 0
+   }
+  },
+  {
+   "id": "413-sandy",
+   "species": 413,
+   "form": "sandy",
+   "sha1": "e75aa9093d4a2c2c83393f33e950934f45bc5175",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 536,
+    "palette": 1
+   }
+  },
+  {
+   "id": "413-trash",
+   "species": 413,
+   "form": "trash",
+   "sha1": "1bdd4b5546ed192b82fd3cb4297861a4780cbc87",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 537,
+    "palette": 0
+   }
+  },
+  {
+   "id": "422-east",
+   "species": 422,
+   "form": "east",
+   "sha1": "2de001b71ddcc032b5e6d4d9a209fcfe82f157ba",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 538,
+    "palette": 0
+   }
+  },
+  {
+   "id": "423-east",
+   "species": 423,
+   "form": "east",
+   "sha1": "44ad5456f36ad25f7bd501d53e01b05bfaa81e4f",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 539,
+    "palette": 0
+   }
+  },
+  {
+   "id": "487-origin",
+   "species": 487,
+   "form": "origin",
+   "sha1": "f26b9d93be8b4f4fd5357c12e8220a16131b3ac1",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 540,
+    "palette": 0
+   }
+  },
+  {
+   "id": "492-sky",
+   "species": 492,
+   "form": "sky",
+   "sha1": "da65d8c0de8bfaf90a517287fddb91f7bed62682",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 541,
+    "palette": 1
+   }
+  },
+  {
+   "id": "479-heat",
+   "species": 479,
+   "form": "heat",
+   "sha1": "fadcdb0bc2154c4db68bf96adfece405219234b7",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 542,
+    "palette": 0
+   }
+  },
+  {
+   "id": "479-wash",
+   "species": 479,
+   "form": "wash",
+   "sha1": "6b01dd16422ac9e3ccd1bfca20e7bfb24eea1ac4",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 543,
+    "palette": 0
+   }
+  },
+  {
+   "id": "479-frost",
+   "species": 479,
+   "form": "frost",
+   "sha1": "f2781897a07bf0194a191b4a46c2cf98071120e5",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 544,
+    "palette": 0
+   }
+  },
+  {
+   "id": "479-fan",
+   "species": 479,
+   "form": "fan",
+   "sha1": "d5fa116ab0331b9405b0e43a34e69c078f1bbb28",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 545,
+    "palette": 0
+   }
+  },
+  {
+   "id": "479-mow",
+   "species": 479,
+   "form": "mow",
+   "sha1": "9e2a110b557f7b53cc745034e021cccebba7e6ee",
+   "origin": {
+    "narc": "poketool/icongra/pl_poke_icon.narc",
+    "index": 546,
+    "palette": 0
+   }
+  }
+ ]
+}
