@@ -108,17 +108,18 @@
 
 /* HP bar: inner bar 8 px = hpBar.height (8, measured); rows from palettes.hp.<level> / hpBar.fillRowsTopToBottom
    (rows 0,1,7 empty, rows 2..6 = dark, mid, light, mid, dark). Track uses palettes.hp.empty rows. */
-[data-theme="b2"] .hpbar { height: 12px; background-color: var(--b2-panel-lo); border: 2px solid var(--b2-panel-lo); box-shadow: 0 0 0 2px var(--b2-text-dim);
-  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #9c9ca5 3px 4px, #f7f7f7 4px 5px, #9c9ca5 5px 6px, #101010 6px 7px, transparent 7px);
-  background-repeat: no-repeat; background-position: center; background-size: 100% 8px; margin: 2px 0; width: calc(100% - 4px); }
-[data-theme="b2"] .hpbar--lg { height: 16px; }
-[data-theme="b2"] .hpbar > i { background-repeat: no-repeat; background-position: center; background-size: 100% 8px; }
+/* hpBar.fillRowsTopToBottom: 8 game px rows at frames.cssScale 2 = 16 css px inner */
+[data-theme="b2"] .hpbar { height: 20px; background-color: var(--b2-panel-lo); border: 2px solid var(--b2-panel-lo); box-shadow: 0 0 0 2px var(--b2-text-dim);
+  background-image: linear-gradient(to bottom, transparent 0 4px, #101010 4px 6px, #9c9ca5 6px 8px, #f7f7f7 8px 10px, #9c9ca5 10px 12px, #101010 12px 14px, transparent 14px);
+  background-repeat: no-repeat; background-position: center; background-size: 100% 16px; margin: 2px 0; width: calc(100% - 4px); }
+[data-theme="b2"] .hpbar--lg { height: 20px; }
+[data-theme="b2"] .hpbar > i { background-repeat: no-repeat; background-position: center; background-size: 100% 16px; }
 [data-theme="b2"] .hpbar[data-level="full"] > i, [data-theme="b2"] .hpbar[data-level="green"] > i { background-color: transparent;
-  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #008c29 3px 4px, #00ff4a 4px 5px, #008c29 5px 6px, #101010 6px 7px, transparent 7px); }
+  background-image: linear-gradient(to bottom, transparent 0 4px, #101010 4px 6px, #008c29 6px 8px, #00ff4a 8px 10px, #008c29 10px 12px, #101010 12px 14px, transparent 14px); }
 [data-theme="b2"] .hpbar[data-level="yellow"] > i { background-color: transparent;
-  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #9c6310 3px 4px, #f7b500 4px 5px, #9c6310 5px 6px, #101010 6px 7px, transparent 7px); }
+  background-image: linear-gradient(to bottom, transparent 0 4px, #101010 4px 6px, #9c6310 6px 8px, #f7b500 8px 10px, #9c6310 10px 12px, #101010 12px 14px, transparent 14px); }
 [data-theme="b2"] .hpbar[data-level="red"] > i { background-color: transparent;
-  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #942131 3px 4px, #ff3142 4px 5px, #942131 5px 6px, #101010 6px 7px, transparent 7px); }
+  background-image: linear-gradient(to bottom, transparent 0 4px, #101010 4px 6px, #942131 6px 8px, #ff3142 8px 10px, #942131 10px 12px, #101010 12px 14px, transparent 14px); }
 
 /* tables and lists: dark header row, thin frame-grey lines */
 [data-theme="b2"] table { background: transparent; }
