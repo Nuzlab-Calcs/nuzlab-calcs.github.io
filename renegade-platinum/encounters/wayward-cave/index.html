@@ -1,4 +1,148 @@
-<!DOCTYPE html><html lang="en" data-theme="base"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wayward Cave encounters | Pokémon Renegade Platinum | Nuzlab</title><meta name="description" content="Wild Pokémon in Wayward Cave (Pokémon Renegade Platinum): methods, slot rates, levels."><meta name="robots" content="noindex"><link rel="canonical" href="https://nuzlab-calcs.github.io/renegade-platinum/encounters/wayward-cave/"><script>(function(){try{var ids=[],k="nuzlab.theme",p=new URLSearchParams(location.search).get("theme"),t=null;if(p==="base"){localStorage.removeItem(k)}else if(p&&ids.indexOf(p)>-1){localStorage.setItem(k,p);t=p}else{var s=localStorage.getItem(k);if(s&&ids.indexOf(s)>-1)t=s}if(t)document.documentElement.setAttribute("data-theme",t);else if(p==="base")document.documentElement.setAttribute("data-theme","base")}catch(e){}})();</script><link rel="stylesheet" href="/_astro/Base.y_baBd9F.css"><style>.crumbs[data-astro-cid-vx4iavld]{font-family:var(--font-display);font-size:.6rem;line-height:1.8}.crumbs__sep[data-astro-cid-vx4iavld]{color:var(--muted)}
+<!DOCTYPE html><html lang="en" data-theme="b2"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wayward Cave encounters | Pokémon Renegade Platinum | Nuzlab</title><meta name="description" content="Wild Pokémon in Wayward Cave (Pokémon Renegade Platinum): methods, slot rates, levels."><meta name="robots" content="noindex"><link rel="canonical" href="https://nuzlab-calcs.github.io/renegade-platinum/encounters/wayward-cave/"><script>(function(){try{var ids=["b2"],k="nuzlab.theme",p=new URLSearchParams(location.search).get("theme"),t=null;if(p==="base"){localStorage.removeItem(k)}else if(p&&ids.indexOf(p)>-1){localStorage.setItem(k,p);t=p}else{var s=localStorage.getItem(k);if(s&&ids.indexOf(s)>-1)t=s}if(t)document.documentElement.setAttribute("data-theme",t);else if(p==="base")document.documentElement.setAttribute("data-theme","base")}catch(e){}})();</script><style>/* Theme b2: Pokemon Black 2 (IREO), serious black-and-white menu look. Facts from src/themes/b2/spec.json (PUNS, generated from the ROM).
+   Pixel rule: the game draws 1 DS px; frames.cssScale = 2, so game px x2 = CSS px (frame layers 1 game px -> 2 CSS px). HP tiles stay 1:1 (inner bar 8 px).
+   Body copy stays system font on a light window (no game font, no game graphics). Text pairs are measured >= 4.5:1 (see report, scripts of the build).
+   Values with status "reference" or "missing" (hpBar.thresholds, hpBar.drainSpeed, cursor.bob) are not used: data-level / base rules stay. */
+
+[data-theme="b2"] {
+  /* palettes.roles.* (rom) */
+  --b2-panel: #212121; --b2-panel-hi: #313131; --b2-panel-lo: #101010;
+  --b2-text: #ffffff; --b2-text-dim: #cecece;
+  --b2-win: #def7ff; --b2-win-frame: #4a4a4a;
+  --b2-accent: #0873c6; --b2-accent-light: #73b5de;
+  /* frames.window.layers (measured): outer #4a4a4a 1px, inner #a5c6d6 1px */
+  --b2-win-inner: #a5c6d6;
+  /* frames.panel.layers / fill (measured) and frames.slot.layers / fill (measured) */
+  --b2-pnl-a: #292939; --b2-pnl-b: #4a5252; --b2-pnl-fill: #181818;
+  --b2-slot-hi: #63b5b5; --b2-slot-fill: #293131;
+  /* base contract tokens */
+  --ink: var(--b2-panel-lo); --paper: var(--b2-win); --muted: var(--b2-win-frame); --line: var(--b2-win-frame);
+  --hp-green: #18c621; --hp-yellow: #efad00; --hp-red: #ff4a39; /* palettes.roles.hp_* */
+  --dither: radial-gradient(var(--b2-win-frame) 1px, transparent 1.5px);
+  --u: 8px; /* 4 game px x 2 */
+  color-scheme: light;
+}
+
+/* page: palettes.roles.panel_lo as backdrop */
+[data-theme="b2"] body { background: var(--b2-panel-lo); color: var(--b2-text); }
+
+/* window frame: frames.window (layers 2 x 1 game px = 2 + 2 CSS px, fill window_bg, cornerCut 0, no shadow) */
+[data-theme="b2"] main,
+[data-theme="b2"] .box,
+[data-theme="b2"] #search-box,
+[data-theme="b2"] .btn {
+  background: var(--b2-win); color: var(--b2-panel-lo);
+  border: 2px solid var(--b2-win-frame); box-shadow: inset 0 0 0 2px var(--b2-win-inner);
+}
+[data-theme="b2"] main { width: min(1000px, calc(100% - 24px)); margin: 16px auto 0; padding: 8px 20px 32px; }
+[data-theme="b2"] .box { padding: calc(2 * var(--u) + 4px); }
+[data-theme="b2"] .box--tight { padding: calc(var(--u) + 2px) calc(1.5 * var(--u) + 2px); }
+[data-theme="b2"] .wrap { padding-left: 16px; padding-right: 16px; }
+[data-theme="b2"] main.wrap { padding: 8px 20px 32px; }
+@media (min-width: 760px) { [data-theme="b2"] main.wrap { padding: 8px 32px 40px; } }
+/* nested windows inside the main window: same frame, sits on a slightly separated fill via the frame alone */
+[data-theme="b2"] main .box { background: #ffffff; }
+[data-theme="b2"] main .box .box { background: var(--b2-win); }
+
+/* text on light windows: dark, never white. links in accent (palettes.roles.accent), selection invert */
+[data-theme="b2"] h1, [data-theme="b2"] h2, [data-theme="b2"] h3, [data-theme="b2"] h4 { color: var(--b2-panel-lo); }
+[data-theme="b2"] h2::after { height: 4px; max-width: 5rem; background: var(--b2-accent); } /* 2 game px */
+[data-theme="b2"] main a { color: var(--b2-accent); }
+[data-theme="b2"] main a:focus-visible { background: var(--b2-accent); color: var(--b2-text); outline-color: var(--b2-accent); }
+[data-theme="b2"] .muted, [data-theme="b2"] .crumbs, [data-theme="b2"] .card span { color: var(--b2-win-frame); }
+[data-theme="b2"] .crumbs a { color: var(--b2-accent); }
+[data-theme="b2"] .note { border-left: 4px solid var(--b2-accent); background: transparent; }
+[data-theme="b2"] :focus-visible { outline: 3px solid var(--b2-accent); outline-offset: 2px; }
+
+/* header: panel with accent line (palettes.roles.panel, accent; frames.panel.layers outer #292939 inside #4a5252) */
+[data-theme="b2"] .top { background: var(--b2-panel); color: var(--b2-text); border-bottom: 4px solid var(--b2-accent); box-shadow: 0 2px 0 var(--b2-pnl-a); }
+[data-theme="b2"] .brand { color: var(--b2-text); }
+[data-theme="b2"] .brand span { color: var(--b2-accent-light); }
+
+/* .screen: dark panel (frames.panel: 3 game px frame = layers #292939 / #4a5252 / #292939, fill #181818) */
+[data-theme="b2"] .screen { background: var(--b2-pnl-fill); color: var(--b2-text); }
+[data-theme="b2"] .screen:not(.top) { border: 2px solid var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-pnl-b), inset 0 0 0 4px var(--b2-pnl-a); padding: 12px 16px; }
+[data-theme="b2"] .top.screen { background: var(--b2-panel); }
+[data-theme="b2"] .screen a, [data-theme="b2"] .screen .box a { color: var(--b2-text); }
+[data-theme="b2"] .screen .box { color: var(--b2-panel-lo); }
+[data-theme="b2"] .screen :focus-visible, [data-theme="b2"] .screen a:focus-visible { outline-color: var(--b2-accent-light); background: var(--b2-accent); color: var(--b2-text); }
+
+/* cursor: cursor.shape = diagonal arrow pointing down-left, 15x15 game px, tip at (0,14), white outline.
+   Colours from cursor.battleCursorColors (accent family) since the box cursor body is red (status measured, but red clashes with HP colour meaning). Built with clip-path, no bitmap. */
+[data-theme="b2"] .cursor { padding-left: 1.7em; }
+[data-theme="b2"] .cursor::before, [data-theme="b2"] .cursor::after,
+[data-theme="b2"] .card::before, [data-theme="b2"] .card::after {
+  content: ""; position: absolute; width: 15px; height: 15px; left: .45em; top: 50%; margin-top: -8px; transform: none; font-size: 0; opacity: 0;
+  clip-path: polygon(0 100%, 0 33%, 23% 57%, 70% 10%, 90% 30%, 43% 77%, 67% 100%);
+}
+[data-theme="b2"] .cursor::before, [data-theme="b2"] .card::before { background: linear-gradient(135deg, #00bdff 0 40%, #0873c6 40% 75%, #084a6b 75%); z-index: 1; }
+[data-theme="b2"] .cursor::after, [data-theme="b2"] .card::after { background: var(--b2-text); transform: scale(1.35); transform-origin: 0 100%; }
+[data-theme="b2"] .cursor:hover::before, [data-theme="b2"] .cursor:hover::after, [data-theme="b2"] .cursor:focus-visible::before, [data-theme="b2"] .cursor:focus-visible::after,
+[data-theme="b2"] .cursor[aria-current="page"]::before, [data-theme="b2"] .cursor[aria-current="page"]::after,
+[data-theme="b2"] .card:hover::before, [data-theme="b2"] .card:hover::after, [data-theme="b2"] .card:focus-visible::before, [data-theme="b2"] .card:focus-visible::after { opacity: 1; }
+
+/* nav: selection = accent (palettes.roles.accent), like the highlighted menu row */
+[data-theme="b2"] .nav a { color: var(--b2-text); text-decoration: none; }
+[data-theme="b2"] .nav a:hover, [data-theme="b2"] .nav a:focus-visible, [data-theme="b2"] .nav a[aria-current="page"] { background: var(--b2-accent); color: var(--b2-text); text-decoration: none; }
+
+/* pill: slot style (frames.slot: layers #292939 / #63b5b5 / #292939, fill #293131) ; solid = selected slot in accent */
+[data-theme="b2"] .pill { background: var(--b2-slot-fill); color: var(--b2-text); border: 2px solid var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-slot-hi); padding: .3rem .6rem; }
+[data-theme="b2"] .pill--solid, [data-theme="b2"] .screen .pill--solid { background: var(--b2-accent); color: var(--b2-text); border-color: var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-accent-light); }
+
+/* btn: window style, hover = accent selection */
+[data-theme="b2"] .btn { font-weight: 700; }
+[data-theme="b2"] .btn:hover, [data-theme="b2"] .btn:focus-visible { background: var(--b2-accent); color: var(--b2-text); box-shadow: inset 0 0 0 2px var(--b2-accent-light); }
+[data-theme="b2"] .btn:focus-visible { outline-color: var(--b2-accent); }
+
+/* cards: menu rows = dark slots, hover = accent selection */
+[data-theme="b2"] .card { background: var(--b2-slot-fill); color: var(--b2-text); border: 2px solid var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-pnl-b); padding-left: calc(1.5 * var(--u) + 1.7em); }
+[data-theme="b2"] .card span { color: var(--b2-text-dim); }
+[data-theme="b2"] .card:hover, [data-theme="b2"] .card:focus-visible { background: var(--b2-accent); color: var(--b2-text); box-shadow: inset 0 0 0 2px var(--b2-accent-light); }
+[data-theme="b2"] .card:hover span, [data-theme="b2"] .card:focus-visible span { color: var(--b2-text); }
+[data-theme="b2"] .card:focus-visible { outline-color: var(--b2-accent); }
+
+/* toggle: accent when on */
+[data-theme="b2"] .toggle input { border: 2px solid var(--b2-win-frame); background: var(--b2-win); }
+[data-theme="b2"] .toggle input::before { background: var(--b2-win-frame); }
+[data-theme="b2"] .toggle input:checked { background: var(--b2-accent); }
+[data-theme="b2"] .toggle input:checked::before { background: var(--b2-text); }
+
+/* HP bar: inner bar 8 px = hpBar.height (8, measured); rows from palettes.hp.<level> / hpBar.fillRowsTopToBottom
+   (rows 0,1,7 empty, rows 2..6 = dark, mid, light, mid, dark). Track uses palettes.hp.empty rows. */
+[data-theme="b2"] .hpbar { height: 12px; background-color: var(--b2-panel-lo); border: 2px solid var(--b2-panel-lo); box-shadow: 0 0 0 2px var(--b2-text-dim);
+  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #9c9ca5 3px 4px, #f7f7f7 4px 5px, #9c9ca5 5px 6px, #101010 6px 7px, transparent 7px);
+  background-repeat: no-repeat; background-position: center; background-size: 100% 8px; margin: 2px 0; width: calc(100% - 4px); }
+[data-theme="b2"] .hpbar--lg { height: 16px; }
+[data-theme="b2"] .hpbar > i { background-repeat: no-repeat; background-position: center; background-size: 100% 8px; }
+[data-theme="b2"] .hpbar[data-level="full"] > i, [data-theme="b2"] .hpbar[data-level="green"] > i { background-color: transparent;
+  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #008c29 3px 4px, #00ff4a 4px 5px, #008c29 5px 6px, #101010 6px 7px, transparent 7px); }
+[data-theme="b2"] .hpbar[data-level="yellow"] > i { background-color: transparent;
+  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #9c6310 3px 4px, #f7b500 4px 5px, #9c6310 5px 6px, #101010 6px 7px, transparent 7px); }
+[data-theme="b2"] .hpbar[data-level="red"] > i { background-color: transparent;
+  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #942131 3px 4px, #ff3142 4px 5px, #942131 5px 6px, #101010 6px 7px, transparent 7px); }
+
+/* tables and lists: dark header row, thin frame-grey lines */
+[data-theme="b2"] table { background: transparent; }
+[data-theme="b2"] th { background: var(--b2-panel); color: var(--b2-text); }
+[data-theme="b2"] th, [data-theme="b2"] td { border-bottom: 1px solid var(--b2-win-frame); }
+[data-theme="b2"] .tablewrap, [data-theme="b2"] .panel, [data-theme="b2"] .mon, [data-theme="b2"] .moves li { border-color: var(--b2-win-frame); background: transparent; }
+@media (max-width: 639px) { [data-theme="b2"] tr { border-color: var(--b2-win-frame); } }
+[data-theme="b2"] .slots li { border-bottom-color: var(--b2-win-frame); }
+[data-theme="b2"] .rate-bar { background: var(--b2-accent); }
+[data-theme="b2"] .type { border-color: var(--b2-win-frame); background: transparent; color: var(--b2-panel-lo); }
+
+/* footer and ads sit on the dark backdrop: dim text (palettes.roles.text_dim) */
+[data-theme="b2"] .foot { color: var(--b2-text-dim); }
+[data-theme="b2"] .foot::before { background: var(--b2-win-frame); }
+[data-theme="b2"] .foot a { color: var(--b2-text); }
+[data-theme="b2"] .foot :focus-visible { outline-color: var(--b2-accent-light); }
+[data-theme="b2"] .ad-slot { background: var(--b2-panel); border-color: var(--b2-win-frame); }
+[data-theme="b2"] .ad-slot::before { color: var(--b2-text-dim); }
+
+/* search: dark panel button, window popup */
+[data-theme="b2"] .search summary { background: var(--b2-panel); color: var(--b2-text); border: 2px solid var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-pnl-b); }
+[data-theme="b2"] .search summary:hover, [data-theme="b2"] .search summary:focus-visible { background: var(--b2-accent); box-shadow: inset 0 0 0 2px var(--b2-accent-light); }
+[data-theme="b2"] #search-box { --pagefind-ui-primary: var(--b2-accent); --pagefind-ui-text: var(--b2-panel-lo); --pagefind-ui-background: var(--b2-win); --pagefind-ui-border: var(--b2-win-frame); }
+</style><link rel="stylesheet" href="/_astro/Base.y_baBd9F.css"><style>.crumbs[data-astro-cid-vx4iavld]{font-family:var(--font-display);font-size:.6rem;line-height:1.8}.crumbs__sep[data-astro-cid-vx4iavld]{color:var(--muted)}
 .levels[data-astro-cid-mayc7elp]{margin-block:.5rem;padding:0}.levels[data-astro-cid-mayc7elp] table[data-astro-cid-mayc7elp]{border-collapse:collapse;width:100%}.levels[data-astro-cid-mayc7elp] th[data-astro-cid-mayc7elp],.levels[data-astro-cid-mayc7elp] td[data-astro-cid-mayc7elp]{text-align:left;border-bottom:2px solid var(--ink);padding:.45rem .75rem}.levels[data-astro-cid-mayc7elp] tr[data-astro-cid-mayc7elp]:last-child td[data-astro-cid-mayc7elp]{border-bottom:0}.levels[data-astro-cid-mayc7elp] .num[data-astro-cid-mayc7elp]{text-align:right}.slots[data-astro-cid-mayc7elp]{margin:0;padding:0;list-style:none}.slots[data-astro-cid-mayc7elp] li[data-astro-cid-mayc7elp]{border-bottom:2px dotted var(--line);justify-content:space-between;gap:.5rem;padding:.45rem 0 .6rem;display:flex;position:relative}.slots[data-astro-cid-mayc7elp] li[data-astro-cid-mayc7elp]:last-child{border-bottom:0}.slots[data-astro-cid-mayc7elp] .sp[data-astro-cid-mayc7elp]{flex-wrap:wrap;align-items:center;gap:.25rem;display:flex}.slots[data-astro-cid-mayc7elp] .rate[data-astro-cid-mayc7elp]{font-variant-numeric:tabular-nums}.rate-bar[data-astro-cid-mayc7elp]{height:4px;width:var(--w);background:var(--ink);position:absolute;bottom:2px;left:0}
 </style></head><body><header class="top screen" data-pagefind-ignore><div class="wrap bar"><a class="brand" href="/" aria-label="Nuzlab home"><span aria-hidden="true">⚗</span>Nuzlab</a><nav class="nav" aria-label="Main"><a class="cursor" href="/start/">Start here</a><a class="cursor" href="/renegade-platinum/">Renegade Platinum</a><a class="cursor" href="/renegade-platinum/level-caps/">Level caps</a><a class="cursor" href="/renegade-platinum/encounters/">Encounters</a><a class="cursor" href="/renegade-platinum/bosses/">Bosses</a><a class="cursor" href="/renegade-platinum/calc/">Calc</a><a class="cursor" href="/renegade-platinum/docs/">Docs</a></nav><details class="search" id="search"><summary>Search</summary><div id="search-box"></div></details></div></header><div class="wrap"><div class="ad-slot" data-ad-slot="top" aria-hidden="true" data-pagefind-ignore></div></div><main class="wrap" data-pagefind-body><nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-vx4iavld><a href="/" data-astro-cid-vx4iavld>Home</a><span aria-hidden="true" class="crumbs__sep" data-astro-cid-vx4iavld> ▸ </span><a href="/renegade-platinum/" data-astro-cid-vx4iavld>Pokémon Renegade Platinum</a><span aria-hidden="true" class="crumbs__sep" data-astro-cid-vx4iavld> ▸ </span><a href="/renegade-platinum/encounters/" data-astro-cid-vx4iavld>Encounters</a><span aria-hidden="true" class="crumbs__sep" data-astro-cid-vx4iavld> ▸ </span><span aria-current="page" data-astro-cid-vx4iavld>Wayward Cave</span></nav><h1 data-astro-cid-mayc7elp>Wayward Cave</h1><h2 data-astro-cid-mayc7elp>Levels</h2><div class="box levels" data-astro-cid-mayc7elp><table data-astro-cid-mayc7elp><thead data-astro-cid-mayc7elp><tr data-astro-cid-mayc7elp><th data-astro-cid-mayc7elp>Method</th><th class="num" data-astro-cid-mayc7elp>Level</th></tr></thead><tbody data-astro-cid-mayc7elp><tr data-astro-cid-mayc7elp><td data-label="Method" data-astro-cid-mayc7elp><span class="pill" data-astro-cid-mayc7elp>Walking</span></td><td class="num" data-label="Level" data-astro-cid-mayc7elp>20-22</td></tr></tbody></table></div><h2 data-astro-cid-mayc7elp>Slots</h2><div class="grid2" data-astro-cid-mayc7elp><section class="box box--tight" data-astro-cid-mayc7elp><h3 data-astro-cid-mayc7elp><span class="pill" data-astro-cid-mayc7elp>Morning</span></h3><ul class="slots" data-astro-cid-mayc7elp><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Zubat <span class="pill">Poison</span><span class="pill">Flying</span></span><span class="rate" data-astro-cid-mayc7elp>20%</span><span class="rate-bar" style="--w:20%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Geodude <span class="pill">Rock</span><span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>20%</span><span class="rate-bar" style="--w:20%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Gible <span class="pill">Dragon</span><span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>20%</span><span class="rate-bar" style="--w:20%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Baltoy <span class="pill">Ground</span><span class="pill">Psychic</span></span><span class="rate" data-astro-cid-mayc7elp>10%</span><span class="rate-bar" style="--w:10%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Sandshrew <span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>10%</span><span class="rate-bar" style="--w:10%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Onix <span class="pill">Rock</span><span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>10%</span><span class="rate-bar" style="--w:10%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Sableye <span class="pill">Dark</span><span class="pill">Ghost</span></span><span class="rate" data-astro-cid-mayc7elp>5%</span><span class="rate-bar" style="--w:5%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Mawile <span class="pill">Steel</span><span class="pill">Fairy</span></span><span class="rate" data-astro-cid-mayc7elp>5%</span><span class="rate-bar" style="--w:5%" aria-hidden="true" data-astro-cid-mayc7elp></span></li></ul></section><section class="box box--tight" data-astro-cid-mayc7elp><h3 data-astro-cid-mayc7elp><span class="pill" data-astro-cid-mayc7elp>Day</span></h3><ul class="slots" data-astro-cid-mayc7elp><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Zubat <span class="pill">Poison</span><span class="pill">Flying</span></span><span class="rate" data-astro-cid-mayc7elp>20%</span><span class="rate-bar" style="--w:20%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Geodude <span class="pill">Rock</span><span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>20%</span><span class="rate-bar" style="--w:20%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Gible <span class="pill">Dragon</span><span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>20%</span><span class="rate-bar" style="--w:20%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Baltoy <span class="pill">Ground</span><span class="pill">Psychic</span></span><span class="rate" data-astro-cid-mayc7elp>10%</span><span class="rate-bar" style="--w:10%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Sandshrew <span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>10%</span><span class="rate-bar" style="--w:10%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Onix <span class="pill">Rock</span><span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>10%</span><span class="rate-bar" style="--w:10%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Sableye <span class="pill">Dark</span><span class="pill">Ghost</span></span><span class="rate" data-astro-cid-mayc7elp>5%</span><span class="rate-bar" style="--w:5%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Mawile <span class="pill">Steel</span><span class="pill">Fairy</span></span><span class="rate" data-astro-cid-mayc7elp>5%</span><span class="rate-bar" style="--w:5%" aria-hidden="true" data-astro-cid-mayc7elp></span></li></ul></section><section class="box box--tight" data-astro-cid-mayc7elp><h3 data-astro-cid-mayc7elp><span class="pill" data-astro-cid-mayc7elp>Night</span></h3><ul class="slots" data-astro-cid-mayc7elp><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Zubat <span class="pill">Poison</span><span class="pill">Flying</span></span><span class="rate" data-astro-cid-mayc7elp>20%</span><span class="rate-bar" style="--w:20%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Geodude <span class="pill">Rock</span><span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>20%</span><span class="rate-bar" style="--w:20%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Gible <span class="pill">Dragon</span><span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>20%</span><span class="rate-bar" style="--w:20%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Baltoy <span class="pill">Ground</span><span class="pill">Psychic</span></span><span class="rate" data-astro-cid-mayc7elp>10%</span><span class="rate-bar" style="--w:10%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Sandshrew <span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>10%</span><span class="rate-bar" style="--w:10%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Onix <span class="pill">Rock</span><span class="pill">Ground</span></span><span class="rate" data-astro-cid-mayc7elp>10%</span><span class="rate-bar" style="--w:10%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Sableye <span class="pill">Dark</span><span class="pill">Ghost</span></span><span class="rate" data-astro-cid-mayc7elp>5%</span><span class="rate-bar" style="--w:5%" aria-hidden="true" data-astro-cid-mayc7elp></span></li><li data-astro-cid-mayc7elp><span class="sp" data-astro-cid-mayc7elp>Mawile <span class="pill">Steel</span><span class="pill">Fairy</span></span><span class="rate" data-astro-cid-mayc7elp>5%</span><span class="rate-bar" style="--w:5%" aria-hidden="true" data-astro-cid-mayc7elp></span></li></ul></section></div></main><div class="wrap"><div class="ad-slot" data-ad-slot="bottom" aria-hidden="true" data-pagefind-ignore></div></div><footer class="foot" data-pagefind-ignore><div class="wrap"><p>Not affiliated with Nintendo, Creatures, GAME FREAK or The Pokémon Company.</p><p>Hack data credit: <a href="https://projectpokemon.org/home/forums/topic/52294-pok%C3%A9mon-renegade-platinum/" rel="noopener">Drayano</a>, author of Pokémon Renegade Platinum. Fan reference, no files or ROMs hosted.</p></div></footer><script>
       (function () {

@@ -1,4 +1,148 @@
-<!DOCTYPE html><html lang="en" data-theme="base"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pokémon Renegade Platinum bosses | Nuzlab</title><meta name="description" content="Boss teams with items, natures, abilities and moves for Pokémon Renegade Platinum."><meta name="robots" content="noindex"><link rel="canonical" href="https://nuzlab-calcs.github.io/renegade-platinum/bosses/"><script>(function(){try{var ids=[],k="nuzlab.theme",p=new URLSearchParams(location.search).get("theme"),t=null;if(p==="base"){localStorage.removeItem(k)}else if(p&&ids.indexOf(p)>-1){localStorage.setItem(k,p);t=p}else{var s=localStorage.getItem(k);if(s&&ids.indexOf(s)>-1)t=s}if(t)document.documentElement.setAttribute("data-theme",t);else if(p==="base")document.documentElement.setAttribute("data-theme","base")}catch(e){}})();</script><link rel="stylesheet" href="/_astro/Base.y_baBd9F.css"><style>.crumbs[data-astro-cid-vx4iavld]{font-family:var(--font-display);font-size:.6rem;line-height:1.8}.crumbs__sep[data-astro-cid-vx4iavld]{color:var(--muted)}
+<!DOCTYPE html><html lang="en" data-theme="b2"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pokémon Renegade Platinum bosses | Nuzlab</title><meta name="description" content="Boss teams with items, natures, abilities and moves for Pokémon Renegade Platinum."><meta name="robots" content="noindex"><link rel="canonical" href="https://nuzlab-calcs.github.io/renegade-platinum/bosses/"><script>(function(){try{var ids=["b2"],k="nuzlab.theme",p=new URLSearchParams(location.search).get("theme"),t=null;if(p==="base"){localStorage.removeItem(k)}else if(p&&ids.indexOf(p)>-1){localStorage.setItem(k,p);t=p}else{var s=localStorage.getItem(k);if(s&&ids.indexOf(s)>-1)t=s}if(t)document.documentElement.setAttribute("data-theme",t);else if(p==="base")document.documentElement.setAttribute("data-theme","base")}catch(e){}})();</script><style>/* Theme b2: Pokemon Black 2 (IREO), serious black-and-white menu look. Facts from src/themes/b2/spec.json (PUNS, generated from the ROM).
+   Pixel rule: the game draws 1 DS px; frames.cssScale = 2, so game px x2 = CSS px (frame layers 1 game px -> 2 CSS px). HP tiles stay 1:1 (inner bar 8 px).
+   Body copy stays system font on a light window (no game font, no game graphics). Text pairs are measured >= 4.5:1 (see report, scripts of the build).
+   Values with status "reference" or "missing" (hpBar.thresholds, hpBar.drainSpeed, cursor.bob) are not used: data-level / base rules stay. */
+
+[data-theme="b2"] {
+  /* palettes.roles.* (rom) */
+  --b2-panel: #212121; --b2-panel-hi: #313131; --b2-panel-lo: #101010;
+  --b2-text: #ffffff; --b2-text-dim: #cecece;
+  --b2-win: #def7ff; --b2-win-frame: #4a4a4a;
+  --b2-accent: #0873c6; --b2-accent-light: #73b5de;
+  /* frames.window.layers (measured): outer #4a4a4a 1px, inner #a5c6d6 1px */
+  --b2-win-inner: #a5c6d6;
+  /* frames.panel.layers / fill (measured) and frames.slot.layers / fill (measured) */
+  --b2-pnl-a: #292939; --b2-pnl-b: #4a5252; --b2-pnl-fill: #181818;
+  --b2-slot-hi: #63b5b5; --b2-slot-fill: #293131;
+  /* base contract tokens */
+  --ink: var(--b2-panel-lo); --paper: var(--b2-win); --muted: var(--b2-win-frame); --line: var(--b2-win-frame);
+  --hp-green: #18c621; --hp-yellow: #efad00; --hp-red: #ff4a39; /* palettes.roles.hp_* */
+  --dither: radial-gradient(var(--b2-win-frame) 1px, transparent 1.5px);
+  --u: 8px; /* 4 game px x 2 */
+  color-scheme: light;
+}
+
+/* page: palettes.roles.panel_lo as backdrop */
+[data-theme="b2"] body { background: var(--b2-panel-lo); color: var(--b2-text); }
+
+/* window frame: frames.window (layers 2 x 1 game px = 2 + 2 CSS px, fill window_bg, cornerCut 0, no shadow) */
+[data-theme="b2"] main,
+[data-theme="b2"] .box,
+[data-theme="b2"] #search-box,
+[data-theme="b2"] .btn {
+  background: var(--b2-win); color: var(--b2-panel-lo);
+  border: 2px solid var(--b2-win-frame); box-shadow: inset 0 0 0 2px var(--b2-win-inner);
+}
+[data-theme="b2"] main { width: min(1000px, calc(100% - 24px)); margin: 16px auto 0; padding: 8px 20px 32px; }
+[data-theme="b2"] .box { padding: calc(2 * var(--u) + 4px); }
+[data-theme="b2"] .box--tight { padding: calc(var(--u) + 2px) calc(1.5 * var(--u) + 2px); }
+[data-theme="b2"] .wrap { padding-left: 16px; padding-right: 16px; }
+[data-theme="b2"] main.wrap { padding: 8px 20px 32px; }
+@media (min-width: 760px) { [data-theme="b2"] main.wrap { padding: 8px 32px 40px; } }
+/* nested windows inside the main window: same frame, sits on a slightly separated fill via the frame alone */
+[data-theme="b2"] main .box { background: #ffffff; }
+[data-theme="b2"] main .box .box { background: var(--b2-win); }
+
+/* text on light windows: dark, never white. links in accent (palettes.roles.accent), selection invert */
+[data-theme="b2"] h1, [data-theme="b2"] h2, [data-theme="b2"] h3, [data-theme="b2"] h4 { color: var(--b2-panel-lo); }
+[data-theme="b2"] h2::after { height: 4px; max-width: 5rem; background: var(--b2-accent); } /* 2 game px */
+[data-theme="b2"] main a { color: var(--b2-accent); }
+[data-theme="b2"] main a:focus-visible { background: var(--b2-accent); color: var(--b2-text); outline-color: var(--b2-accent); }
+[data-theme="b2"] .muted, [data-theme="b2"] .crumbs, [data-theme="b2"] .card span { color: var(--b2-win-frame); }
+[data-theme="b2"] .crumbs a { color: var(--b2-accent); }
+[data-theme="b2"] .note { border-left: 4px solid var(--b2-accent); background: transparent; }
+[data-theme="b2"] :focus-visible { outline: 3px solid var(--b2-accent); outline-offset: 2px; }
+
+/* header: panel with accent line (palettes.roles.panel, accent; frames.panel.layers outer #292939 inside #4a5252) */
+[data-theme="b2"] .top { background: var(--b2-panel); color: var(--b2-text); border-bottom: 4px solid var(--b2-accent); box-shadow: 0 2px 0 var(--b2-pnl-a); }
+[data-theme="b2"] .brand { color: var(--b2-text); }
+[data-theme="b2"] .brand span { color: var(--b2-accent-light); }
+
+/* .screen: dark panel (frames.panel: 3 game px frame = layers #292939 / #4a5252 / #292939, fill #181818) */
+[data-theme="b2"] .screen { background: var(--b2-pnl-fill); color: var(--b2-text); }
+[data-theme="b2"] .screen:not(.top) { border: 2px solid var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-pnl-b), inset 0 0 0 4px var(--b2-pnl-a); padding: 12px 16px; }
+[data-theme="b2"] .top.screen { background: var(--b2-panel); }
+[data-theme="b2"] .screen a, [data-theme="b2"] .screen .box a { color: var(--b2-text); }
+[data-theme="b2"] .screen .box { color: var(--b2-panel-lo); }
+[data-theme="b2"] .screen :focus-visible, [data-theme="b2"] .screen a:focus-visible { outline-color: var(--b2-accent-light); background: var(--b2-accent); color: var(--b2-text); }
+
+/* cursor: cursor.shape = diagonal arrow pointing down-left, 15x15 game px, tip at (0,14), white outline.
+   Colours from cursor.battleCursorColors (accent family) since the box cursor body is red (status measured, but red clashes with HP colour meaning). Built with clip-path, no bitmap. */
+[data-theme="b2"] .cursor { padding-left: 1.7em; }
+[data-theme="b2"] .cursor::before, [data-theme="b2"] .cursor::after,
+[data-theme="b2"] .card::before, [data-theme="b2"] .card::after {
+  content: ""; position: absolute; width: 15px; height: 15px; left: .45em; top: 50%; margin-top: -8px; transform: none; font-size: 0; opacity: 0;
+  clip-path: polygon(0 100%, 0 33%, 23% 57%, 70% 10%, 90% 30%, 43% 77%, 67% 100%);
+}
+[data-theme="b2"] .cursor::before, [data-theme="b2"] .card::before { background: linear-gradient(135deg, #00bdff 0 40%, #0873c6 40% 75%, #084a6b 75%); z-index: 1; }
+[data-theme="b2"] .cursor::after, [data-theme="b2"] .card::after { background: var(--b2-text); transform: scale(1.35); transform-origin: 0 100%; }
+[data-theme="b2"] .cursor:hover::before, [data-theme="b2"] .cursor:hover::after, [data-theme="b2"] .cursor:focus-visible::before, [data-theme="b2"] .cursor:focus-visible::after,
+[data-theme="b2"] .cursor[aria-current="page"]::before, [data-theme="b2"] .cursor[aria-current="page"]::after,
+[data-theme="b2"] .card:hover::before, [data-theme="b2"] .card:hover::after, [data-theme="b2"] .card:focus-visible::before, [data-theme="b2"] .card:focus-visible::after { opacity: 1; }
+
+/* nav: selection = accent (palettes.roles.accent), like the highlighted menu row */
+[data-theme="b2"] .nav a { color: var(--b2-text); text-decoration: none; }
+[data-theme="b2"] .nav a:hover, [data-theme="b2"] .nav a:focus-visible, [data-theme="b2"] .nav a[aria-current="page"] { background: var(--b2-accent); color: var(--b2-text); text-decoration: none; }
+
+/* pill: slot style (frames.slot: layers #292939 / #63b5b5 / #292939, fill #293131) ; solid = selected slot in accent */
+[data-theme="b2"] .pill { background: var(--b2-slot-fill); color: var(--b2-text); border: 2px solid var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-slot-hi); padding: .3rem .6rem; }
+[data-theme="b2"] .pill--solid, [data-theme="b2"] .screen .pill--solid { background: var(--b2-accent); color: var(--b2-text); border-color: var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-accent-light); }
+
+/* btn: window style, hover = accent selection */
+[data-theme="b2"] .btn { font-weight: 700; }
+[data-theme="b2"] .btn:hover, [data-theme="b2"] .btn:focus-visible { background: var(--b2-accent); color: var(--b2-text); box-shadow: inset 0 0 0 2px var(--b2-accent-light); }
+[data-theme="b2"] .btn:focus-visible { outline-color: var(--b2-accent); }
+
+/* cards: menu rows = dark slots, hover = accent selection */
+[data-theme="b2"] .card { background: var(--b2-slot-fill); color: var(--b2-text); border: 2px solid var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-pnl-b); padding-left: calc(1.5 * var(--u) + 1.7em); }
+[data-theme="b2"] .card span { color: var(--b2-text-dim); }
+[data-theme="b2"] .card:hover, [data-theme="b2"] .card:focus-visible { background: var(--b2-accent); color: var(--b2-text); box-shadow: inset 0 0 0 2px var(--b2-accent-light); }
+[data-theme="b2"] .card:hover span, [data-theme="b2"] .card:focus-visible span { color: var(--b2-text); }
+[data-theme="b2"] .card:focus-visible { outline-color: var(--b2-accent); }
+
+/* toggle: accent when on */
+[data-theme="b2"] .toggle input { border: 2px solid var(--b2-win-frame); background: var(--b2-win); }
+[data-theme="b2"] .toggle input::before { background: var(--b2-win-frame); }
+[data-theme="b2"] .toggle input:checked { background: var(--b2-accent); }
+[data-theme="b2"] .toggle input:checked::before { background: var(--b2-text); }
+
+/* HP bar: inner bar 8 px = hpBar.height (8, measured); rows from palettes.hp.<level> / hpBar.fillRowsTopToBottom
+   (rows 0,1,7 empty, rows 2..6 = dark, mid, light, mid, dark). Track uses palettes.hp.empty rows. */
+[data-theme="b2"] .hpbar { height: 12px; background-color: var(--b2-panel-lo); border: 2px solid var(--b2-panel-lo); box-shadow: 0 0 0 2px var(--b2-text-dim);
+  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #9c9ca5 3px 4px, #f7f7f7 4px 5px, #9c9ca5 5px 6px, #101010 6px 7px, transparent 7px);
+  background-repeat: no-repeat; background-position: center; background-size: 100% 8px; margin: 2px 0; width: calc(100% - 4px); }
+[data-theme="b2"] .hpbar--lg { height: 16px; }
+[data-theme="b2"] .hpbar > i { background-repeat: no-repeat; background-position: center; background-size: 100% 8px; }
+[data-theme="b2"] .hpbar[data-level="full"] > i, [data-theme="b2"] .hpbar[data-level="green"] > i { background-color: transparent;
+  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #008c29 3px 4px, #00ff4a 4px 5px, #008c29 5px 6px, #101010 6px 7px, transparent 7px); }
+[data-theme="b2"] .hpbar[data-level="yellow"] > i { background-color: transparent;
+  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #9c6310 3px 4px, #f7b500 4px 5px, #9c6310 5px 6px, #101010 6px 7px, transparent 7px); }
+[data-theme="b2"] .hpbar[data-level="red"] > i { background-color: transparent;
+  background-image: linear-gradient(to bottom, transparent 0 2px, #101010 2px 3px, #942131 3px 4px, #ff3142 4px 5px, #942131 5px 6px, #101010 6px 7px, transparent 7px); }
+
+/* tables and lists: dark header row, thin frame-grey lines */
+[data-theme="b2"] table { background: transparent; }
+[data-theme="b2"] th { background: var(--b2-panel); color: var(--b2-text); }
+[data-theme="b2"] th, [data-theme="b2"] td { border-bottom: 1px solid var(--b2-win-frame); }
+[data-theme="b2"] .tablewrap, [data-theme="b2"] .panel, [data-theme="b2"] .mon, [data-theme="b2"] .moves li { border-color: var(--b2-win-frame); background: transparent; }
+@media (max-width: 639px) { [data-theme="b2"] tr { border-color: var(--b2-win-frame); } }
+[data-theme="b2"] .slots li { border-bottom-color: var(--b2-win-frame); }
+[data-theme="b2"] .rate-bar { background: var(--b2-accent); }
+[data-theme="b2"] .type { border-color: var(--b2-win-frame); background: transparent; color: var(--b2-panel-lo); }
+
+/* footer and ads sit on the dark backdrop: dim text (palettes.roles.text_dim) */
+[data-theme="b2"] .foot { color: var(--b2-text-dim); }
+[data-theme="b2"] .foot::before { background: var(--b2-win-frame); }
+[data-theme="b2"] .foot a { color: var(--b2-text); }
+[data-theme="b2"] .foot :focus-visible { outline-color: var(--b2-accent-light); }
+[data-theme="b2"] .ad-slot { background: var(--b2-panel); border-color: var(--b2-win-frame); }
+[data-theme="b2"] .ad-slot::before { color: var(--b2-text-dim); }
+
+/* search: dark panel button, window popup */
+[data-theme="b2"] .search summary { background: var(--b2-panel); color: var(--b2-text); border: 2px solid var(--b2-pnl-a); box-shadow: inset 0 0 0 2px var(--b2-pnl-b); }
+[data-theme="b2"] .search summary:hover, [data-theme="b2"] .search summary:focus-visible { background: var(--b2-accent); box-shadow: inset 0 0 0 2px var(--b2-accent-light); }
+[data-theme="b2"] #search-box { --pagefind-ui-primary: var(--b2-accent); --pagefind-ui-text: var(--b2-panel-lo); --pagefind-ui-background: var(--b2-win); --pagefind-ui-border: var(--b2-win-frame); }
+</style><link rel="stylesheet" href="/_astro/Base.y_baBd9F.css"><style>.crumbs[data-astro-cid-vx4iavld]{font-family:var(--font-display);font-size:.6rem;line-height:1.8}.crumbs__sep[data-astro-cid-vx4iavld]{color:var(--muted)}
 .menu[data-astro-cid-zqb4z27g]{margin-block:1rem;display:grid}.menu__item[data-astro-cid-zqb4z27g]{min-height:var(--tap,44px);color:inherit;gap:.1rem;padding:.5rem 1rem;text-decoration:none;display:grid}.menu__item[data-astro-cid-zqb4z27g]+.menu__item[data-astro-cid-zqb4z27g]{border-top:2px solid var(--ink)}.menu__item[data-astro-cid-zqb4z27g] span[data-astro-cid-zqb4z27g]{color:var(--muted);font-size:.9rem}@media (width>=760px){.menu[data-astro-cid-zqb4z27g]{grid-template-columns:1fr 1fr}.menu__item[data-astro-cid-zqb4z27g]:nth-child(2){border-top:0}}
 </style></head><body><header class="top screen" data-pagefind-ignore><div class="wrap bar"><a class="brand" href="/" aria-label="Nuzlab home"><span aria-hidden="true">⚗</span>Nuzlab</a><nav class="nav" aria-label="Main"><a class="cursor" href="/start/">Start here</a><a class="cursor" href="/renegade-platinum/">Renegade Platinum</a><a class="cursor" href="/renegade-platinum/level-caps/">Level caps</a><a class="cursor" href="/renegade-platinum/encounters/">Encounters</a><a class="cursor" href="/renegade-platinum/bosses/" aria-current="page">Bosses</a><a class="cursor" href="/renegade-platinum/calc/">Calc</a><a class="cursor" href="/renegade-platinum/docs/">Docs</a></nav><details class="search" id="search"><summary>Search</summary><div id="search-box"></div></details></div></header><div class="wrap"><div class="ad-slot" data-ad-slot="top" aria-hidden="true" data-pagefind-ignore></div></div><main class="wrap" data-pagefind-body><nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-vx4iavld><a href="/" data-astro-cid-vx4iavld>Home</a><span aria-hidden="true" class="crumbs__sep" data-astro-cid-vx4iavld> ▸ </span><a href="/renegade-platinum/" data-astro-cid-vx4iavld>Pokémon Renegade Platinum</a><span aria-hidden="true" class="crumbs__sep" data-astro-cid-vx4iavld> ▸ </span><span aria-current="page" data-astro-cid-vx4iavld>Bosses</span></nav><h1 data-astro-cid-zqb4z27g>Pokémon Renegade Platinum: bosses</h1><p data-astro-cid-zqb4z27g>35 bosses in game order, each with full teams.</p><nav class="box menu" aria-label="Bosses" data-astro-cid-zqb4z27g><a class="menu__item cursor" href="/renegade-platinum/bosses/steven/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>PKMN Trainer Steven</strong><span data-astro-cid-zqb4z27g>Oreburgh City</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/roark/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Leader Roark</strong><span data-astro-cid-zqb4z27g>Oreburgh City ~ Oreburgh Gym · cap 16</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/mars/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Commander Mars</strong><span data-astro-cid-zqb4z27g>Valley Windworks · 4 teams</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/cheryl/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>PKMN Trainer Cheryl</strong><span data-astro-cid-zqb4z27g>Eterna Forest</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/gardenia/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Leader Gardenia</strong><span data-astro-cid-zqb4z27g>Eterna City ~ Eterna Gym · cap 26</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/jupiter/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Commander Jupiter</strong><span data-astro-cid-zqb4z27g>Eterna City ~ Team Galactic Building · 3 teams</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/dawn/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>PKMN Trainer Dawn</strong><span data-astro-cid-zqb4z27g>Route 207 · 9 teams</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/lucas/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>PKMN Trainer Lucas</strong><span data-astro-cid-zqb4z27g>Route 207 · 9 teams</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/mira/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>PKMN Trainer Mira</strong><span data-astro-cid-zqb4z27g>Wayward Cave</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/aaron/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Elite Four Aaron</strong><span data-astro-cid-zqb4z27g>Route 208 · 6 teams · cap 72</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/fantina/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Leader Fantina</strong><span data-astro-cid-zqb4z27g>Hearthome City ~ Hearthome Gym · cap 33</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/barry/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>PKMN Trainer Barry</strong><span data-astro-cid-zqb4z27g>Hearthome City ~ Hearthome Gym · 12 teams</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/saturn/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Commander Saturn</strong><span data-astro-cid-zqb4z27g>Route 212 ~ North · 3 teams</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/backlot/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Gentleman Backlot</strong><span data-astro-cid-zqb4z27g>Route 212 ~ North</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/maylene/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Leader Maylene</strong><span data-astro-cid-zqb4z27g>Veilstone City ~ Veilstone Gym · cap 39</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/wake/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Leader Wake</strong><span data-astro-cid-zqb4z27g>Pastoria City ~ Pastoria Gym · cap 44</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/cyrus/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Galactic Boss Cyrus</strong><span data-astro-cid-zqb4z27g>Celestic Town · 4 teams</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/darach/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Castle Valet Darach</strong><span data-astro-cid-zqb4z27g>Pal Park</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/riley/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>PKMN Trainer Riley</strong><span data-astro-cid-zqb4z27g>Iron Island</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/byron/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Leader Byron</strong><span data-astro-cid-zqb4z27g>Canalave City ~ Canalave Gym · cap 53</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/candice/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Leader Candice</strong><span data-astro-cid-zqb4z27g>Snowpoint City ~ Snowpoint Gym · cap 56</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/dahlia/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Arcade Star Dahlia</strong><span data-astro-cid-zqb4z27g>Sunyshore City</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/volkner/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Leader Volkner</strong><span data-astro-cid-zqb4z27g>Sunyshore City ~ Sunyshore Gym · cap 62</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/marley/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>PKMN Trainer Marley</strong><span data-astro-cid-zqb4z27g>Victory Road ~ East</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/bertha/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Elite Four Bertha</strong><span data-astro-cid-zqb4z27g>Pokémon League ~ Round 1 · 5 teams · cap 73</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/flint/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Elite Four Flint</strong><span data-astro-cid-zqb4z27g>Pokémon League ~ Round 1 · 5 teams · cap 74</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/lucian/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Elite Four Lucian</strong><span data-astro-cid-zqb4z27g>Pokémon League ~ Round 1 · 5 teams · cap 75</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/cynthia/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Champion Cynthia</strong><span data-astro-cid-zqb4z27g>Pokémon League ~ Round 1 · 5 teams · cap 78</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/heather/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Ace Trainer Heather</strong><span data-astro-cid-zqb4z27g>Route 225</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/wyver/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Ace Trainer Wyver</strong><span data-astro-cid-zqb4z27g>Route 226</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/slythe/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Ace Trainer Slythe</strong><span data-astro-cid-zqb4z27g>Route 227</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/buck/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>PKMN Trainer Buck</strong><span data-astro-cid-zqb4z27g>Route 227</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/shade/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Ace Trainer Shade</strong><span data-astro-cid-zqb4z27g>Route 228</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/gene/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Ace Trainer Gene</strong><span data-astro-cid-zqb4z27g>Route 229</span></a><a class="menu__item cursor" href="/renegade-platinum/bosses/luna/" data-astro-cid-zqb4z27g><strong data-astro-cid-zqb4z27g>Ace Trainer Luna</strong><span data-astro-cid-zqb4z27g>Route 230</span></a></nav></main><div class="wrap"><div class="ad-slot" data-ad-slot="bottom" aria-hidden="true" data-pagefind-ignore></div></div><footer class="foot" data-pagefind-ignore><div class="wrap"><p>Not affiliated with Nintendo, Creatures, GAME FREAK or The Pokémon Company.</p><p>Hack data credit: <a href="https://projectpokemon.org/home/forums/topic/52294-pok%C3%A9mon-renegade-platinum/" rel="noopener">Drayano</a>, author of Pokémon Renegade Platinum. Fan reference, no files or ROMs hosted.</p></div></footer><script>
       (function () {
